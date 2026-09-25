@@ -1,0 +1,1572 @@
+{
+  "scno": "1122051212406289",
+  "days": {
+    "2026-07-09": {
+      "slots": [
+        {
+          "time": "00:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.21 vs typical=0.369, below typical. Ordinary background."
+        },
+        {
+          "time": "00:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.272 vs typical=0.355, below typical."
+        },
+        {
+          "time": "01:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.228 vs typical=0.338, below typical."
+        },
+        {
+          "time": "01:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.262 vs typical=0.362, below typical."
+        },
+        {
+          "time": "02:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.256 vs typical=0.347, below typical."
+        },
+        {
+          "time": "02:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.228 vs typical=0.369, below typical."
+        },
+        {
+          "time": "03:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.232 vs typical=0.346, below typical."
+        },
+        {
+          "time": "03:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.276 vs typical=0.324, below typical."
+        },
+        {
+          "time": "04:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.228 vs typical=0.341, below typical."
+        },
+        {
+          "time": "04:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.222 vs typical=0.348, below typical."
+        },
+        {
+          "time": "05:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.262 vs typical=0.321, below typical."
+        },
+        {
+          "time": "05:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.258 vs typical=0.325, below typical."
+        },
+        {
+          "time": "06:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.202 vs typical=0.341, below typical. Inside 06:00-10:00 window but no excess."
+        },
+        {
+          "time": "06:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.286 vs typical=0.323, below typical."
+        },
+        {
+          "time": "07:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.212 vs typical=0.325, below typical."
+        },
+        {
+          "time": "07:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.224 vs typical=0.326, below typical."
+        },
+        {
+          "time": "08:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.28 vs typical=0.316, below typical."
+        },
+        {
+          "time": "08:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.25 vs typical=0.304, below typical."
+        },
+        {
+          "time": "09:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.23 vs typical=0.311, below typical."
+        },
+        {
+          "time": "09:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.29 vs typical=0.317, below typical."
+        },
+        {
+          "time": "10:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.26 vs typical=0.312, below typical."
+        },
+        {
+          "time": "10:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.266 vs typical=0.345, below typical."
+        },
+        {
+          "time": "11:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.3 vs typical=0.455, below typical."
+        },
+        {
+          "time": "11:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=1.95 vs typical=2.082, below typical - this household's own typical is already elevated here (median reflects how commonly they cook around this hour), no excess today."
+        },
+        {
+          "time": "12:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.418 vs typical=1.682, well below typical."
+        },
+        {
+          "time": "12:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=1.016 vs typical=0.887, excess 0.13kW - too small to attribute."
+        },
+        {
+          "time": "13:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.774 vs typical=0.472, excess 0.3kW - modest, inside window but not a clear signal."
+        },
+        {
+          "time": "13:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.642 vs typical=0.456, excess 0.19kW - small."
+        },
+        {
+          "time": "14:00",
+          "induction": {
+            "active": true,
+            "confidence": 0.75,
+            "attributed_kw": 1.8,
+            "trend": "recurring"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=3.256 vs typical=0.458, excess 2.8kW. Inside 11:00-15:00 window. Excess exceeds induction ceiling (1.8kW) - capped there, remainder plausibly AC (7.5kW ceiling, cycling). Timing (early afternoon) and duration fit this household's own common midday cooking pattern (induction seen on 44% of days), just running a bit later than the historical median slot today."
+        },
+        {
+          "time": "14:30",
+          "induction": {
+            "active": true,
+            "confidence": 0.75,
+            "attributed_kw": 1.8,
+            "trend": "recurring"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=3.434 vs typical=0.384, excess 3.05kW - continues the same session, capped at ceiling."
+        },
+        {
+          "time": "15:00",
+          "induction": {
+            "active": true,
+            "confidence": 0.65,
+            "attributed_kw": 1.8,
+            "trend": "recurring"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=2.656 vs typical=0.408, excess 2.25kW - tail end of the same session, right at the window boundary.",
+          "flags": [
+            "WINDOW FLAG: induction active at slot 30 (15:00), outside every survey_confirmed_windows range for this household's cooktop"
+          ]
+        },
+        {
+          "time": "15:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.362 vs typical=0.376, back to typical - session has ended."
+        },
+        {
+          "time": "16:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.362 vs typical=0.375, near typical."
+        },
+        {
+          "time": "16:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.334 vs typical=0.427, below typical."
+        },
+        {
+          "time": "17:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.392 vs typical=0.492, below typical. Inside 17:00-22:00 window but no excess."
+        },
+        {
+          "time": "17:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.43 vs typical=0.479, below typical."
+        },
+        {
+          "time": "18:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.376 vs typical=0.433, below typical."
+        },
+        {
+          "time": "18:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.408 vs typical=0.372, excess 0.04kW - negligible."
+        },
+        {
+          "time": "19:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.384 vs typical=0.332, excess 0.05kW - negligible."
+        },
+        {
+          "time": "19:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.85,
+            "attributed_kw": 2.554,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.554 vs typical=0.324, excess 2.23kW. Start time (19:30) matches this household's own median EV start hour (19.5) almost exactly. Magnitude fits a 4-wheeler slow-charger class, well beyond induction's 1.8kW ceiling for a sustained run."
+        },
+        {
+          "time": "20:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.85,
+            "attributed_kw": 3.914,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=3.914 vs typical=0.335. Session continues, magnitude rising toward a flat plateau."
+        },
+        {
+          "time": "20:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.85,
+            "attributed_kw": 3.926,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=3.926 vs typical=0.328. Nearly identical to the previous slot - flat plateau shape typical of charging, not cooking."
+        },
+        {
+          "time": "21:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 3.512,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=3.512 vs typical=0.314. Session continues, gradual decline beginning."
+        },
+        {
+          "time": "21:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.962,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.962 vs typical=0.304. Steady decline continues, consistent with one long session tapering."
+        },
+        {
+          "time": "22:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.486,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.486 vs typical=0.317. Session continues past the cooking window boundary (irrelevant for ev, which isn't window-anchored)."
+        },
+        {
+          "time": "22:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.75,
+            "attributed_kw": 2.642,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.642 vs typical=0.318. Still clearly elevated."
+        },
+        {
+          "time": "23:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.75,
+            "attributed_kw": 2.126,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.126 vs typical=0.325. Continuing decline."
+        },
+        {
+          "time": "23:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.75,
+            "attributed_kw": 1.9,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=1.9 vs typical=0.33. Still elevated at day's end; next_day_head_kw shows 1.6-1.89kW continuing into tomorrow, consistent with this household's ~9-hour median EV session duration extending past midnight."
+        }
+      ],
+      "day_warnings": []
+    },
+    "2026-05-16": {
+      "slots": [
+        {
+          "time": "00:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.85,
+            "attributed_kw": 2.766,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.766 vs typical=0.369. prev_day_tail_kw shows 2.51-3.25kW through 23:30 last night - this is the same EV session continuing across midnight, not a new event. Matches this household's median EV timing/magnitude (start ~19:30, ~9h duration, median_kw 1.95)."
+        },
+        {
+          "time": "00:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.85,
+            "attributed_kw": 2.844,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.844 vs typical=0.355. Session continues, still near its plateau level."
+        },
+        {
+          "time": "01:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.85,
+            "attributed_kw": 2.57,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.57 vs typical=0.338. Session continues, gradual decline beginning."
+        },
+        {
+          "time": "01:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.164,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.164 vs typical=0.362. Continuing decline."
+        },
+        {
+          "time": "02:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.164,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.164 vs typical=0.347. Steady at similar level."
+        },
+        {
+          "time": "02:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.192,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.192 vs typical=0.369. Session continues."
+        },
+        {
+          "time": "03:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.184,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.184 vs typical=0.346. Session continues."
+        },
+        {
+          "time": "03:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.75,
+            "attributed_kw": 1.896,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=1.896 vs typical=0.324. Gradual decline continues."
+        },
+        {
+          "time": "04:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.75,
+            "attributed_kw": 2.124,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=2.124 vs typical=0.341. Still clearly elevated."
+        },
+        {
+          "time": "04:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 1.458,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=1.458 vs typical=0.348. Continuing to taper, consistent with approaching the end of a ~9h session that started the previous evening."
+        },
+        {
+          "time": "05:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 1.47,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=1.47 vs typical=0.321. Tail of the session."
+        },
+        {
+          "time": "05:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 1.486,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=1.486 vs typical=0.325. Tail continues."
+        },
+        {
+          "time": "06:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.65,
+            "attributed_kw": 1.376,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=1.376 vs typical=0.341. Still elevated but fading."
+        },
+        {
+          "time": "06:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.6,
+            "attributed_kw": 1.638,
+            "trend": "recurring"
+          },
+          "reasoning": "kw=1.638 vs typical=0.323. Last slot of the overnight session's tail before it ends; the next slot jumps to a different, sharper shape consistent with cooking starting instead."
+        },
+        {
+          "time": "07:00",
+          "induction": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 1.8,
+            "trend": "new"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=3.356 vs typical=0.325, excess 3.03kW. Inside 06:00-10:00 window. Sharp jump distinct in shape from the fading EV tail - consistent with morning cooking starting. Excess exceeds induction ceiling (1.8kW), capped there.",
+          "flags": [
+            "TREND MISMATCH: induction reported trend='new' but the historical evidence suggests 'recurring' - double-check this call"
+          ]
+        },
+        {
+          "time": "07:30",
+          "induction": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 1.8,
+            "trend": "new"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=3.482 vs typical=0.326, excess 3.16kW. Continues the same morning cooking burst.",
+          "flags": [
+            "TREND MISMATCH: induction reported trend='new' but the historical evidence suggests 'recurring' - double-check this call"
+          ]
+        },
+        {
+          "time": "08:00",
+          "induction": {
+            "active": true,
+            "confidence": 0.5,
+            "attributed_kw": 0.98,
+            "trend": "new"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=1.3 vs typical=0.316, excess 0.98kW. Dip between dishes, still inside window - treated as a pause within the same multi-dish morning meal rather than a separate event, consistent with a full meal taking one to three hours.",
+          "flags": [
+            "TREND MISMATCH: induction reported trend='new' but the historical evidence suggests 'recurring' - double-check this call"
+          ]
+        },
+        {
+          "time": "08:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.322 vs typical=0.304, negligible excess - brief lull."
+        },
+        {
+          "time": "09:00",
+          "induction": {
+            "active": true,
+            "confidence": 0.65,
+            "attributed_kw": 1.8,
+            "trend": "new"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=2.188 vs typical=0.311, excess 1.88kW. Second phase of the same extended morning meal session (multiple dishes), still inside window.",
+          "flags": [
+            "TREND MISMATCH: induction reported trend='new' but the historical evidence suggests 'recurring' - double-check this call"
+          ]
+        },
+        {
+          "time": "09:30",
+          "induction": {
+            "active": true,
+            "confidence": 0.65,
+            "attributed_kw": 1.78,
+            "trend": "new"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=2.094 vs typical=0.317, excess 1.78kW. Session continues, right at the induction ceiling.",
+          "flags": [
+            "TREND MISMATCH: induction reported trend='new' but the historical evidence suggests 'recurring' - double-check this call"
+          ]
+        },
+        {
+          "time": "10:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.342 vs typical=0.312, negligible - morning meal session has ended."
+        },
+        {
+          "time": "10:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=1.034 vs typical=0.345, excess 0.69kW. Between windows (06:00-10:00 has ended, 11:00-15:00 hasn't started) - weak evidence either way, too brief and unsupported to attribute."
+        },
+        {
+          "time": "11:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.574 vs typical=0.455, excess 0.12kW - negligible."
+        },
+        {
+          "time": "11:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=1.442 vs typical=2.082, below typical - this household's own typical is already elevated here, no excess today."
+        },
+        {
+          "time": "12:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=1.25 vs typical=1.682, below typical."
+        },
+        {
+          "time": "12:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.438 vs typical=0.887, below typical."
+        },
+        {
+          "time": "13:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.4 vs typical=0.472, below typical."
+        },
+        {
+          "time": "13:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.322 vs typical=0.456, below typical."
+        },
+        {
+          "time": "14:00",
+          "induction": {
+            "active": true,
+            "confidence": 0.55,
+            "attributed_kw": 1.2,
+            "trend": "new"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=1.662 vs typical=0.458, excess 1.2kW. Inside 11:00-15:00 window, isolated single-slot burst under the induction ceiling - fits a single quick dish.",
+          "flags": [
+            "TREND MISMATCH: induction reported trend='new' but the historical evidence suggests 'recurring' - double-check this call"
+          ]
+        },
+        {
+          "time": "14:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.458 vs typical=0.384, negligible - burst has ended."
+        },
+        {
+          "time": "15:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.434 vs typical=0.408, negligible."
+        },
+        {
+          "time": "15:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.378 vs typical=0.376, negligible."
+        },
+        {
+          "time": "16:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=1.816 vs typical=0.375, excess 1.44kW - but this falls outside every survey_confirmed_windows range (between the 11-15 and 17-22 windows), which is weak evidence against attributing it to induction. Single isolated slot with no other support - left unattributed rather than guessed."
+        },
+        {
+          "time": "16:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.808 vs typical=0.427, excess 0.38kW - tapering from the prior slot, still outside any window."
+        },
+        {
+          "time": "17:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.476 vs typical=0.492, below typical. Inside 17:00-22:00 window but no excess."
+        },
+        {
+          "time": "17:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.416 vs typical=0.479, below typical."
+        },
+        {
+          "time": "18:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.404 vs typical=0.433, below typical."
+        },
+        {
+          "time": "18:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.402 vs typical=0.372, negligible excess."
+        },
+        {
+          "time": "19:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.23 vs typical=0.332, below typical."
+        },
+        {
+          "time": "19:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.264 vs typical=0.324, below typical. Notably this is this household's usual EV start hour, but no new session starts today - last night's session already covered the overnight window."
+        },
+        {
+          "time": "20:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.292 vs typical=0.335, below typical."
+        },
+        {
+          "time": "20:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.242 vs typical=0.328, below typical."
+        },
+        {
+          "time": "21:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.264 vs typical=0.314, below typical."
+        },
+        {
+          "time": "21:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.254 vs typical=0.304, below typical."
+        },
+        {
+          "time": "22:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.27 vs typical=0.317, below typical."
+        },
+        {
+          "time": "22:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.266 vs typical=0.318, below typical."
+        },
+        {
+          "time": "23:00",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.212 vs typical=0.325, below typical."
+        },
+        {
+          "time": "23:30",
+          "induction": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "reasoning": "kw=0.26 vs typical=0.33, below typical."
+        }
+      ],
+      "day_warnings": []
+    }
+  }
+}
