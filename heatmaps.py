@@ -27,7 +27,7 @@ def to_grid(series):
     df["slot"] = df["ts"].dt.hour * 2 + df["ts"].dt.minute // 30
     return df.pivot(index="date", columns="slot", values="kw")
 
-def plot_heatmap(grid, scno, baseline, cook_bump, out_path):
+def plot_heatmap(grid, scno, baseline_kw, out_path):
     fig, ax = plt.subplots(figsize=(10, 8))
     vmax = np.nanpercentile(np.abs(grid.values), 98)
     im = ax.imshow(grid.values, aspect="auto", cmap="RdBu_r", vmin=-vmax, vmax=vmax,
@@ -37,7 +37,7 @@ def plot_heatmap(grid, scno, baseline, cook_bump, out_path):
     ax.set_ylabel(f"Day (n={len(grid)}, {grid.index.min().date()} to {grid.index.max().date()})")
     name = NAMES.get(scno, scno)
     ax.set_title(f"{name}  (SCNO ...{scno[-6:]})\nresidual kW = actual - expected "
-                 f"(fitted baseline {baseline:.2f} kW, cooktop-window uplift {cook_bump:.2f} kW)")
+                 f"(median fitted baseline {baseline_kw:.2f} kW)")
     cbar = fig.colorbar(im, ax=ax, label="Residual kW (red = more than expected)")
     fig.tight_layout()
     fig.savefig(out_path, dpi=130)
@@ -48,5 +48,6 @@ if __name__ == "__main__":
     for scno in R.columns:
         grid = to_grid(R[scno])
         out_path = os.path.join(OUT_PATH, "heatmaps", f"{scno[-6:]}.png")
-        plot_heatmap(grid, scno, scales.loc[scno, "baseline_kw"], scales.loc[scno, "cook_bump_kw"], out_path)
+        baseline_kw = float(scales.loc[scno].median())
+        plot_heatmap(grid, scno, baseline_kw, out_path)
         print(f"saved {out_path}  (residual range {grid.min().min():.1f} to {grid.max().max():.1f} kW)")

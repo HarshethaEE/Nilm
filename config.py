@@ -5,6 +5,9 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 
 CONSUMPTION_CSV = os.path.join(_HERE, "data", "consumption_4_months.csv")
 EQUIPMENT_XLSX = os.path.join(_HERE, "data", "pilot_equipment_labels.xlsx")
+PILOT_41_CONSUMPTION_CSV = os.path.join(_HERE, "data", "pilot_41_consumers_jun_jul_2026.csv")
+PILOT_41_CROSSWALK_CSV = os.path.join(_HERE, "data", "selected_UKSCNO_MSNS.csv")
+DOMESTIC_SERVICES_XLSX = os.path.join(_HERE, "data", "Domestic Services with Load Particulars.xlsx")
 
 # Consumers excluded from analysis, with reason. The workbook keeps every
 # consumer on record; exclusion happens only here, in code, so it's a

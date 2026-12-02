@@ -1,0 +1,1781 @@
+{
+  "scno": "1122051326074341",
+  "days": {
+    "2026-08-27": {
+      "slots": [
+        {
+          "time": "00:00",
+          "reasoning": "Reading 5.422kW is below max_ac_plus_other_kw. No cooking window. Sustained plateau suggests EV. Fits EV profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 4.558,
+            "units_running": 2
+          },
+          "actual_kw": 5.422,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 5.42kW is below the EV threshold of 11.36kW (1.8 x typical 6.31kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=5.42 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed",
+            "CALIBRATION: ordinary-equipment scale x1.27 from this day's 14 quiet slots"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 4.558,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "00:30",
+          "reasoning": "Reading 5.588kW continues steady plateau. No cooking window. EV pattern sustained.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 4.724,
+            "units_running": 2
+          },
+          "actual_kw": 5.588,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 5.59kW is below the EV threshold of 10.75kW (1.8 x typical 5.97kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=5.59 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 4.724,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "01:00",
+          "reasoning": "Reading 5.592kW maintains plateau. No cooking window. EV remains best fit.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 4.728,
+            "units_running": 2
+          },
+          "actual_kw": 5.592,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 5.59kW is below the EV threshold of 10.69kW (1.8 x typical 5.94kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=5.59 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 4.728,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "01:30",
+          "reasoning": "Reading 5.468kW continues plateau. No cooking window. EV pattern sustained.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 4.604,
+            "units_running": 2
+          },
+          "actual_kw": 5.468,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 5.47kW is below the EV threshold of 10.48kW (1.8 x typical 5.82kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=5.47 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 4.604,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "02:00",
+          "reasoning": "Reading 5.21kW continues plateau. No cooking window. EV remains best fit.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 4.346,
+            "units_running": 2
+          },
+          "actual_kw": 5.21,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 5.21kW is below the EV threshold of 10.38kW (1.8 x typical 5.77kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=5.21 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 4.346,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "02:30",
+          "reasoning": "Reading 5.134kW continues plateau. No cooking window. EV pattern sustained.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 4.27,
+            "units_running": 2
+          },
+          "actual_kw": 5.134,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 5.13kW is below the EV threshold of 10.39kW (1.8 x typical 5.77kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=5.13 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 4.27,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "03:00",
+          "reasoning": "Reading 4.856kW continues plateau. No cooking window. EV remains best fit.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.992,
+            "units_running": 2
+          },
+          "actual_kw": 4.856,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 4.86kW is below the EV threshold of 9.82kW (1.8 x typical 5.45kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=4.86 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.992,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "03:30",
+          "reasoning": "Reading 5.268kW continues plateau. No cooking window. EV pattern sustained.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 4.404,
+            "units_running": 2
+          },
+          "actual_kw": 5.268,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 5.27kW is below the EV threshold of 9.85kW (1.8 x typical 5.47kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=5.27 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 4.404,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "04:00",
+          "reasoning": "Reading 5.034kW continues plateau. No cooking window. EV remains best fit.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 4.17,
+            "units_running": 2
+          },
+          "actual_kw": 5.034,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 5.03kW is below the EV threshold of 9.93kW (1.8 x typical 5.52kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=5.03 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 4.17,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "04:30",
+          "reasoning": "Reading 4.84kW continues plateau. No cooking window. EV pattern sustained.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.976,
+            "units_running": 2
+          },
+          "actual_kw": 4.84,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 4.84kW is below the EV threshold of 9.10kW (1.8 x typical 5.06kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=4.84 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.976,
+            "lighting:Tube light": 0.012,
+            "fan": 0.359,
+            "fridge": 0.478,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "05:00",
+          "reasoning": "Reading 4.844kW continues plateau. No cooking window. EV remains best fit.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.98,
+            "units_running": 2
+          },
+          "actual_kw": 4.844,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 4.84kW is below the EV threshold of 8.49kW (1.8 x typical 4.71kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=4.84 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.98,
+            "lighting:Tube light": 0.056,
+            "fan": 0.34,
+            "fridge": 0.453,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "05:30",
+          "reasoning": "Reading 3.488kW drops significantly. Still in EV window but below threshold for EV. No cooking window.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 2.624,
+            "units_running": 1
+          },
+          "actual_kw": 3.488,
+          "flags": [
+            "CONTINUITY-MARKED AC: kw=3.49 continues the 5.60kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 2.624,
+            "lighting:Tube light": 0.056,
+            "fan": 0.34,
+            "fridge": 0.453,
+            "other:Mixer": 0.013,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "06:00",
+          "reasoning": "Reading 3.312kW. Cooking window begins. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 3.312,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.041,
+            "fan": 0.185,
+            "fridge": 0.329,
+            "other:Mixer": 0.184,
+            "other:Washing machine": 0.549,
+            "other:Grinder": 0.025
+          },
+          "unexplained_kw": 0.0,
+          "flags": [
+            "STACK FLAG: ac was active at 05:30 and the reading is still at the same level (3.31kW vs 3.49kW) when induction starts at 06:00, but ac was dropped - appliances stack, and none stops because a cooking window starts"
+          ]
+        },
+        {
+          "time": "06:30",
+          "reasoning": "Reading 3.296kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 3.296,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.04,
+            "fan": 0.183,
+            "fridge": 0.325,
+            "other:Mixer": 0.182,
+            "other:Washing machine": 0.542,
+            "other:Grinder": 0.024
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "07:00",
+          "reasoning": "Reading 2.604kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 1.308,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 2.604,
+          "balance": {
+            "induction": 1.308,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "fan": 0.188,
+            "fridge": 0.334,
+            "other:Mixer": 0.187,
+            "other:Washing machine": 0.558,
+            "other:Grinder": 0.025
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "07:30",
+          "reasoning": "Reading 0.908kW. Low reading during cooking window. Likely end of induction burst.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 0.908,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.003,
+            "fan": 0.132,
+            "fridge": 0.234,
+            "other:Mixer": 0.131,
+            "other:Washing machine": 0.391,
+            "other:Grinder": 0.017
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "08:00",
+          "reasoning": "Reading 3.464kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 3.464,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "fan": 0.213,
+            "fridge": 0.377,
+            "other:Mixer": 0.211,
+            "other:Washing machine": 0.63,
+            "other:Grinder": 0.028
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "08:30",
+          "reasoning": "Reading 2.99kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 1.526,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 2.99,
+          "balance": {
+            "induction": 1.526,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "fan": 0.213,
+            "fridge": 0.377,
+            "other:Mixer": 0.211,
+            "other:Washing machine": 0.63,
+            "other:Grinder": 0.028
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "09:00",
+          "reasoning": "Reading 5.804kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 5.804,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.85,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 1.829
+        },
+        {
+          "time": "09:30",
+          "reasoning": "Reading 4.126kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 4.126,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.85,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 0.151
+        },
+        {
+          "time": "10:00",
+          "reasoning": "Reading 0.888kW. Cooking window ends. Very low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 0.888,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.07
+        },
+        {
+          "time": "10:30",
+          "reasoning": "Reading 0.906kW. Very low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 0.906,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.088
+        },
+        {
+          "time": "11:00",
+          "reasoning": "Reading 1.582kW. Cooking window begins. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 0.718,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 1.582,
+          "balance": {
+            "induction": 0.718,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "fan": 0.22,
+            "fridge": 0.391,
+            "other:Mixer": 0.219,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.029
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "11:30",
+          "reasoning": "Reading 0.864kW. Very low reading during cooking window. Likely end of induction burst.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 0.864,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "fan": 0.22,
+            "fridge": 0.391,
+            "other:Mixer": 0.219,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.029
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "12:00",
+          "reasoning": "Reading 0.928kW. Very low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 0.928,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "fan": 0.237,
+            "fridge": 0.42,
+            "other:Mixer": 0.235,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.031
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "12:30",
+          "reasoning": "Reading 1.256kW. Low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 1.256,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 0.131
+        },
+        {
+          "time": "13:00",
+          "reasoning": "Reading 4.012kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 4.012,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.255,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 0.632
+        },
+        {
+          "time": "13:30",
+          "reasoning": "Reading 4.208kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 4.208,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.255,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 0.828
+        },
+        {
+          "time": "14:00",
+          "reasoning": "Reading 6.4kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 6.4,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.255,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 3.02
+        },
+        {
+          "time": "14:30",
+          "reasoning": "Reading 4.774kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 4.774,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.255,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 1.394
+        },
+        {
+          "time": "15:00",
+          "reasoning": "Reading 2.86kW. Cooking window ends. Low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 2.86,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.255,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 1.787
+        },
+        {
+          "time": "15:30",
+          "reasoning": "Reading 2.196kW. Low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 2.196,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.255,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 1.123
+        },
+        {
+          "time": "16:00",
+          "reasoning": "Reading 3.758kW. No cooking window. Possible AC activity. Fits AC profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 2.894,
+            "units_running": 1
+          },
+          "actual_kw": 3.758,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 2.894,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.046
+        },
+        {
+          "time": "16:30",
+          "reasoning": "Reading 4.26kW. No cooking window. Possible AC activity. Fits AC profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.396,
+            "units_running": 1
+          },
+          "actual_kw": 4.26,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.396,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.046
+        },
+        {
+          "time": "17:00",
+          "reasoning": "Reading 1.662kW. Cooking window begins. Low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 1.662,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.006,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 0.537
+        },
+        {
+          "time": "17:30",
+          "reasoning": "Reading 1.296kW. Cooking window continues. Low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 1.296,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.089,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 0.088
+        },
+        {
+          "time": "18:00",
+          "reasoning": "Reading 1.134kW. Cooking window continues. Low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 1.134,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.083,
+            "fan": 0.27,
+            "fridge": 0.478,
+            "other:Mixer": 0.267,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.036
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "18:30",
+          "reasoning": "Reading 1.116kW. Cooking window continues. Low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 1.116,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.082,
+            "fan": 0.265,
+            "fridge": 0.471,
+            "other:Mixer": 0.263,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.035
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "19:00",
+          "reasoning": "Reading 1.058kW. Cooking window continues. Low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 1.058,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.107,
+            "fan": 0.244,
+            "fridge": 0.433,
+            "other:Mixer": 0.242,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.032
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "19:30",
+          "reasoning": "Reading 1.164kW. Cooking window continues. Low reading. Nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 1.164,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.118,
+            "fan": 0.268,
+            "fridge": 0.476,
+            "other:Mixer": 0.266,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.035
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "20:00",
+          "reasoning": "Reading 4.458kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 4.458,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.127,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 1.212
+        },
+        {
+          "time": "20:30",
+          "reasoning": "Reading 4.552kW. Cooking window continues. Possible induction burst. Fits induction profile.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "units_running": 0
+          },
+          "actual_kw": 4.552,
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.127,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 1.306
+        },
+        {
+          "time": "21:00",
+          "reasoning": "Reading 7.518kW. Cooking window continues. High reading. Possible EV + induction. Fits combined profile. Post-processing AC plausibility check: credited 4.18kW at low confidence because a 6-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 4.178,
+            "units_running": 2
+          },
+          "actual_kw": 7.518,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 7.52kW is below the EV threshold of 12.45kW (1.8 x typical 6.91kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "AC PLAUSIBILITY CREDITED: 4.18kW of a 6-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (2 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ],
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 4.178,
+            "lighting:Tube light": 0.127,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 0.094
+        },
+        {
+          "time": "21:30",
+          "reasoning": "Reading 7.366kW. Cooking window continues. High reading. Possible EV + induction. Fits combined profile. Post-processing AC plausibility check: credited 4.03kW at low confidence because a 6-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 2.0,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 4.026,
+            "units_running": 2
+          },
+          "actual_kw": 7.366,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 7.37kW is below the EV threshold of 12.82kW (1.8 x typical 7.12kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "AC PLAUSIBILITY CREDITED: 4.03kW of a 6-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (2 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ],
+          "balance": {
+            "induction": 2.0,
+            "ev": 0.0,
+            "ac": 4.026,
+            "lighting:Tube light": 0.127,
+            "fan": 0.287,
+            "fridge": 0.509,
+            "other:Mixer": 0.285,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.038
+          },
+          "unexplained_kw": 0.094
+        },
+        {
+          "time": "22:00",
+          "reasoning": "Reading 6.926kW. Cooking window ends. High reading. Likely EV continuation. Fits EV profile. Post-processing AC plausibility check: credited 5.81kW at low confidence because a 6-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 5.814,
+            "units_running": 2
+          },
+          "actual_kw": 6.926,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 6.93kW is below the EV threshold of 12.52kW (1.8 x typical 6.96kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "AC PLAUSIBILITY CREDITED: 5.81kW of a 6-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (2 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 5.814,
+            "lighting:Tube light": 0.127,
+            "fan": 0.383,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.077
+        },
+        {
+          "time": "22:30",
+          "reasoning": "Reading 6.224kW. EV window continues. High reading. Likely EV continuation. Fits EV profile. Post-processing AC plausibility check: credited 5.18kW at low confidence because a 6-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 5.18,
+            "units_running": 2
+          },
+          "actual_kw": 6.224,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 6.22kW is below the EV threshold of 13.57kW (1.8 x typical 7.54kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "AC PLAUSIBILITY CREDITED: 5.18kW of a 6-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (2 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 5.18,
+            "lighting:Tube light": 0.063,
+            "fan": 0.383,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.073
+        },
+        {
+          "time": "23:00",
+          "reasoning": "Reading 5.706kW. EV window continues. High reading. Likely EV continuation. Fits EV profile. Post-processing AC plausibility check: credited 4.66kW at low confidence because a 6-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 4.662,
+            "units_running": 2
+          },
+          "actual_kw": 5.706,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 5.71kW is below the EV threshold of 12.23kW (1.8 x typical 6.79kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "AC PLAUSIBILITY CREDITED: 4.66kW of a 6-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (2 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 4.662,
+            "lighting:Tube light": 0.063,
+            "fan": 0.383,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.073
+        },
+        {
+          "time": "23:30",
+          "reasoning": "Reading 6.098kW. EV window ends. High reading. Likely EV continuation. Fits EV profile. Post-processing AC plausibility check: credited 5.05kW at low confidence because a 6-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 5.054,
+            "units_running": 2
+          },
+          "actual_kw": 6.098,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 6.10kW is below the EV threshold of 11.44kW (1.8 x typical 6.36kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "AC PLAUSIBILITY CREDITED: 5.05kW of a 6-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (2 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 5.054,
+            "lighting:Tube light": 0.063,
+            "fan": 0.383,
+            "fridge": 0.509,
+            "other:Mixer": 0.014,
+            "other:Washing machine": 0.0,
+            "other:Grinder": 0.002
+          },
+          "unexplained_kw": 0.073
+        }
+      ],
+      "day_warnings": [
+        "DAY-LEVEL FLAG: induction is marked in 16 of 48 slots (8 hours of cooking) - more than a normal day; check"
+      ],
+      "day_energy_kwh": {
+        "induction": 14.776,
+        "ev": 0.0,
+        "ac": 42.79,
+        "lighting:Tube light": 0.866,
+        "fan": 7.046,
+        "fridge": 11.214,
+        "other:Mixer": 3.409,
+        "other:Washing machine": 3.265,
+        "other:Grinder": 0.456,
+        "unexplained": 7.386,
+        "meter_total": 91.209
+      },
+      "retrieved_chunks": []
+    }
+  }
+}

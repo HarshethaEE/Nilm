@@ -2,8 +2,10 @@
 
 Detects EV-charging and induction-stove usage from 30-minute smart-meter
 readings plus a known-equipment survey, for a 10-consumer pilot in
-Visakhapatnam / East Godavari. A small reasoning model (Qwen3.5-4B) judges
-the ambiguous cases; everything else is deterministic code.
+Visakhapatnam / East Godavari. Deterministic detectors and guardrails retain
+the appliance-specific schedule and physical constraints; Qwen3 Coder 480B
+A35B on Amazon Bedrock judges ambiguous cases through the AWS SDK for Python
+(Boto3), directly. No LiteLLM gateway or Docker setup is required.
 
 ## Setup
 
@@ -17,7 +19,98 @@ Data files are already in `data/`:
 - `consumption_4_months.csv` — raw half-hourly readings, 1 May–31 Aug 2026
 - `pilot_equipment_labels.xlsx` — consumers / equipment / labels workbook
 
-## Running the pipeline
+## Direct Amazon Bedrock setup
+
+The application calls Bedrock's Converse API with Boto3, using model
+`qwen.qwen3-coder-480b-a35b-v1:0` in `ap-south-1`. It reads configuration
+from the ignored project `.env` file. No LiteLLM, Docker, AWS access-key,
+secret-key, or session-token fields are needed.
+
+The project `.env` is configured with the model, region, and a **$5 rolling
+30-day local usage cap**. Enter a newly rotated Bedrock API key in
+`AWS_BEARER_TOKEN_BEDROCK`; do not reuse a key previously shared in chat.
+Bedrock recognizes this environment variable for Boto3 authentication.
+Verify that the configured rates ($0.53 per million input tokens and $2.12
+per million output tokens) match your active Bedrock pricing tier.
+
+The local cap is enforced by a SQLite usage ledger at
+`out/bedrock_budget.sqlite3`. It reserves enough budget for the configured
+maximum output and retries before a call, then settles the reservation using
+Bedrock's reported token usage. An interrupted request can leave a
+conservative reservation in the ledger until it ages out of the 30-day
+window. This cap only covers requests made through this project's code; set
+an AWS-side budget or billing alert as a separate safeguard.
+
+EV is treated as a last resort. The actual slot reading must be at least
+1.8 times (80% above) that consumer's same-time typical baseline, and the
+remaining shape/duration guardrails must also support EV. If the baseline is
+missing or zero, the slot is not labeled EV. Below the threshold the
+surveyed-equipment, induction, and AC logic applies; any remaining energy
+stays unexplained rather than being assigned to EV.
+
+For AC, the pipeline also checks the residual after supported target labels
+and surveyed ordinary equipment have been accounted for. A run of at least
+two consecutive slots with enough remaining load to plausibly fit surveyed AC
+can receive a low-confidence AC estimate before the automatic EV-window
+fallback. This is a plausibility estimate, not confirmation; it is capped at
+the surveyed AC capacity, and any excess stays unexplained. A reading near
+the typical baseline does not by itself rule AC out because recurring AC may
+already be part of that baseline. The batch runner also checks prior
+successful mappings from the preceding seven days; repeated AC detections at
+the same time modestly raise confidence. Very long unexplained runs (over
+eight hours) are left unassigned by this fallback because they are too
+ambiguous to call AC from meter load alone.
+
+On Windows PowerShell, edit `.env` in the project folder and paste the new
+Bedrock key after `AWS_BEARER_TOKEN_BEDROCK=`. Then run the smoke test:
+
+```powershell
+python test.py
+```
+
+For one consumer on one day, run exactly one consumer-day mapping (one
+Bedrock request, containing that day's 48 half-hour readings):
+
+```powershell
+python batch_predict.py 2026-08-25 2026-08-25 --scnos <SCNO> --out results/qwen3-coder-480b-a35b-ev-last-resort
+```
+
+Replace `<SCNO>` with the consumer's full ID and the example date with a day
+in the dataset (2026-05-01 through 2026-08-31) that has 48 clean readings.
+The result is written to
+`results/qwen3-coder-480b-a35b-ev-last-resort/<SCNO>.json`. A successful existing
+consumer-day in that output folder is skipped; use another `--out` folder
+to deliberately run it again.
+
+For the June-July Pilot 41 dataset, `batch_predict.py` routes listed SCNOs
+through `selected_UKSCNO_MSNS.csv` and the domestic-services workbook. The
+currently resolvable set has 26 consumers; 14 meter serials have no usable
+crosswalk. The first domestic-services row is used where a UKSCNO has
+duplicate surveys. These 26 consumers have no matching cooktop survey rows
+in the available pilot labels, so model-generated induction labels are
+removed pending cooktop survey data. July 2 and 3, 2026 have complete
+readings for all 26. Run them with:
+
+```powershell
+python batch_predict.py 2026-07-02 2026-07-03 --scnos "1111281754155480,1111281754313287,11132600VS006288,1122051212004877,1122051212272201,1122051218272307,1122051222135212,1122051326053643,1122051326059846,1122051326147288,1122051326272810,1122051326299096,112206A806395213,112206B706081767,112208B208295930,112208B608158428,112208B608180139,112208B608325058,112208B608326172,112413A023369976,112413A042258827,1163242151000850,1163272159003635,116583K022002068,116597M024003053,1211010300024338" --out "results/pilot41-jul2-3"
+```
+
+This makes up to 52 Bedrock requests (one per consumer-day); successful
+existing results are skipped on rerun.
+
+To run aggregate verdicts and daily mappings across the full dataset:
+
+```powershell
+python run_all.py --full
+```
+
+This continues to use the survey-derived appliance schedules and existing
+EV, induction, AC, continuity, sanctioned-load, and duration guardrails.
+Daily mappings are saved under `results/qwen3-coder-480b-a35b-ev-last-resort/`; the Qwen
+model uses a separate RAG index so earlier model verdicts do not affect the
+new run. To limit the date range, pass `--start-date` and `--end-date`.
+
+## Running the deterministic pipeline
 
 ```bash
 python3 run_all.py
@@ -36,8 +129,9 @@ This runs, in order:
    card (`out/feature_cards.json`) for the model — no raw readings leave
    this stage, only hashed IDs and summary statistics.
 
-Run each script individually instead of `run_all.py` if you want to inspect
-output between steps.
+Use `python run_all.py --full` after `.env` is configured to also run
+aggregate model verdicts and per-consumer, per-day equipment mappings. Run
+each script individually to inspect outputs between steps.
 
 ## Per-timestamp appliance mapping (`disaggregate.py`)
 
@@ -78,11 +172,10 @@ the survey would show up — this is a finer-grained view of the same
 "unexplained" concept `episodes.py` already produces at the statistical
 level, now with the model's actual appliance-level reasoning behind it.
 
-**Not yet wired into `feature_cards.py` or `judge.py`** — it currently
-runs standalone, one day at a time. Running it across all ~100 days for
-all 10 consumers (~1,000 calls) and folding the result into the verdict
-pipeline is the natural next step once you've checked its output against
-a few real days by eye.
+Daily mapping remains a separate result from aggregate feature-card
+verdicts. `python run_all.py --full` runs both paths against the same
+cleaned readings and equipment survey, then stores daily mappings in the
+model-specific results folder.
 
 ## Running the model step (`judge.py`)
 
@@ -126,55 +219,9 @@ local hashing vectorizer automatically, with a clear warning printed — this
 fallback has no real semantic understanding and is for testing the
 retrieval *logic* only, never for production use.
 
-It works against either:
-
-**A) A local mock (no live model, just to test the plumbing)**
-
-```bash
-python3 mock_vllm_server.py        # leave running in one terminal
-python3 judge.py                   # in another terminal
-```
-
-The mock returns rule-of-thumb verdicts and critiques from the card — it
-does **not** run Qwen3.5-4B or do any real reasoning. It exists only to
-verify the full loop (retrieval, citation validation, draft, reflection,
-hard gates, caching, indexing) end to end, without needing a live endpoint.
-
-**B) A real Qwen3.5-4B, via the HF Inference Providers router (recommended)**
-
-1. Get a Hugging Face token (huggingface.co/settings/tokens) and set up
-   billing (huggingface.co/settings/billing) — the router is pay-per-request,
-   no idle billing, nothing to deploy.
-2. Copy `.env.example` to `.env` — the defaults already point at the router
-   with `Qwen/Qwen3.5-4B:featherless-ai`. Fill in your real `HF_TOKEN`.
-3. Run `python3 judge.py` — nothing else changes.
-
-**C) A real Qwen3.5-4B, via your own dedicated Inference Endpoint**
-
-See the section below and `run_batch.py` if you'd rather deploy and control
-your own hardware instead of using the router.
-
-1. Deploy a dedicated Inference Endpoint running vLLM with
-   `Qwen/Qwen3.5-4B` (or point at your own vLLM server — same API). Needs
-   a payment method on the Hugging Face account (Inference Endpoints is
-   billed separately from the account plan, by the second while running).
-2. Copy `.env.example` to `.env` and fill in `HF_TOKEN` and `HF_MODEL_ID`.
-3. Either:
-   - **Manual:** paste the endpoint's URL into `HF_ENDPOINT_URL` and run
-     `python3 judge.py` directly — you're responsible for pausing the
-     endpoint afterward in the HF console.
-   - **Automatic (recommended):** fill in `HF_ENDPOINT_NAME` and
-     `HF_NAMESPACE` instead (from the endpoint's console URL) and run
-     `python3 run_batch.py` — it resumes the endpoint if paused, waits
-     until it's ready, runs `feature_cards.py` + `judge.py`, then pauses
-     the endpoint again automatically, so a run never leaves a billed GPU
-     running by accident.
-
-Verify the non-thinking-mode flag name (`ENABLE_THINKING` in
-`judge_config.py`, sent as `chat_template_kwargs.enable_thinking`) against
-Qwen3.5's actual vLLM serving docs before trusting it in production — this
-convention comes from the Qwen3 family and hasn't been confirmed against a
-live Qwen3.5 endpoint from this environment.
+The production model route is direct Amazon Bedrock through Boto3. The
+offline unit tests exercise the deterministic schedule and guardrail logic
+without making Bedrock requests.
 
 Output: `out/verdicts.json`, one EV/induction verdict per consumer, plus a
 `hard_gate_notes` field showing any place the model's answer was corrected
@@ -203,10 +250,10 @@ python3 injection_test.py
 | `feature_cards.py` | Per-consumer JSON card for the model |
 | `disaggregate.py` | Per-timestamp appliance mapping, one day at a time (standalone, not yet wired into the card/verdict flow) |
 | `rag_store.py` | FAISS index: reference knowledge + growing case history |
-| `judge_config.py` | Model endpoint + RAG/reflection config — the file to edit for real deployment |
+| `judge_config.py` | Bedrock model, region, budget, and RAG/reflection configuration |
+| `bedrock_client.py` | Direct Boto3 Converse requests and JSON response validation |
+| `bedrock_budget.py` | Local rolling 30-day Bedrock usage reservations and accounting |
 | `judge.py` | Retrieval → draft → citation validation → reflection → hard gates → indexing |
-| `mock_vllm_server.py` | Local stand-in for the model API, for testing without a live endpoint |
-| `run_batch.py` | Only needed for a self-deployed dedicated endpoint (starts/pauses it automatically) |
 
 ## Known limitations (carried over from the pilot analysis)
 

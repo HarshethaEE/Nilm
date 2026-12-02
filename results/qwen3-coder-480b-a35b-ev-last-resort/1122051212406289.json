@@ -1,0 +1,1621 @@
+{
+  "scno": "1122051212406289",
+  "days": {
+    "2026-08-24": {
+      "slots": [
+        {
+          "time": "00:00",
+          "reasoning": "Low reading, matches ordinary floor. No induction window. Not EV (below threshold). Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.25,
+          "flags": [
+            "CALIBRATION: ordinary-equipment scale x1.80 from this day's 18 quiet slots"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.083
+        },
+        {
+          "time": "00:30",
+          "reasoning": "Low reading, matches ordinary floor. No induction window. Not EV (below threshold). Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.418,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.251
+        },
+        {
+          "time": "01:00",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run, >1.8x typical). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 3.63,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.88,
+          "balance": {
+            "induction": 0.0,
+            "ev": 3.63,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.083
+        },
+        {
+          "time": "01:30",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 3.564,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.924,
+          "balance": {
+            "induction": 0.0,
+            "ev": 3.564,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.193
+        },
+        {
+          "time": "02:00",
+          "reasoning": "Very high reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 5.152,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 5.41,
+          "balance": {
+            "induction": 0.0,
+            "ev": 5.152,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.091
+        },
+        {
+          "time": "02:30",
+          "reasoning": "Very high reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 5.223,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 5.592,
+          "balance": {
+            "induction": 0.0,
+            "ev": 5.223,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.202
+        },
+        {
+          "time": "03:00",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 3.362,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.708,
+          "balance": {
+            "induction": 0.0,
+            "ev": 3.362,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.179
+        },
+        {
+          "time": "03:30",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 2.397,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.742,
+          "balance": {
+            "induction": 0.0,
+            "ev": 2.397,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.178
+        },
+        {
+          "time": "04:00",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 2.629,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.97,
+          "balance": {
+            "induction": 0.0,
+            "ev": 2.629,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.174
+        },
+        {
+          "time": "04:30",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 2.26,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.608,
+          "balance": {
+            "induction": 0.0,
+            "ev": 2.26,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.181
+        },
+        {
+          "time": "05:00",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 2.323,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.644,
+          "balance": {
+            "induction": 0.0,
+            "ev": 2.323,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.154
+        },
+        {
+          "time": "05:30",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 2.241,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.566,
+          "balance": {
+            "induction": 0.0,
+            "ev": 2.241,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.158
+        },
+        {
+          "time": "06:00",
+          "reasoning": "High reading, in cooking window. Could be EV+induction. Verdict: EV+induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 0.52,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 1.839,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.38,
+          "balance": {
+            "induction": 0.52,
+            "ev": 1.839,
+            "ac": 0.0,
+            "fan": 0.003,
+            "other:Television": 0.0,
+            "fridge": 0.014,
+            "other:Mixer": 0.003
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "06:30",
+          "reasoning": "High reading, in cooking window. Could be EV+induction. Verdict: EV+induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 0.526,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 1.622,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.148,
+          "balance": {
+            "induction": 0.526,
+            "ev": 1.622,
+            "ac": 0.0,
+            "fan": 0.0,
+            "other:Television": 0.0,
+            "fridge": 0.0,
+            "other:Mixer": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "07:00",
+          "reasoning": "High reading, in cooking window. Could be EV+induction. Verdict: EV+induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 0.491,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 1.465,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.986,
+          "balance": {
+            "induction": 0.491,
+            "ev": 1.465,
+            "ac": 0.0,
+            "fan": 0.005,
+            "other:Television": 0.0,
+            "fridge": 0.021,
+            "other:Mixer": 0.004
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "07:30",
+          "reasoning": "High reading, in cooking window. Could be EV+induction. Verdict: EV+induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 0.478,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 1.278,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.804,
+          "balance": {
+            "induction": 0.478,
+            "ev": 1.278,
+            "ac": 0.0,
+            "fan": 0.008,
+            "other:Television": 0.0,
+            "fridge": 0.033,
+            "other:Mixer": 0.007
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "08:00",
+          "reasoning": "Moderate reading, in cooking window. Likely induction. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 0.298,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.614,
+          "balance": {
+            "induction": 0.298,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.133
+        },
+        {
+          "time": "08:30",
+          "reasoning": "Moderate reading, in cooking window. Likely induction. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 0.518,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.822,
+          "balance": {
+            "induction": 0.518,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.121
+        },
+        {
+          "time": "09:00",
+          "reasoning": "Moderate reading, in cooking window. Likely induction. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 0.519,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.83,
+          "balance": {
+            "induction": 0.519,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.036,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.092
+        },
+        {
+          "time": "09:30",
+          "reasoning": "Low reading, in cooking window. Likely induction residual. Verdict: induction.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.338,
+          "flags": [
+            "NOT POSSIBLE: induction was marked, but the reading (kw=0.34) is only 0.09kW above this day's lowest reading (0.25kW), less than the smallest plausible induction draw (0.30kW) - ordinary equipment alone explains it",
+            "HEDGE FLAG: reasoning names induction as plausible in this in-window slot, but induction.active is False - the model may be hedging instead of committing; review whether induction should have been credited here"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.036,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.119
+        },
+        {
+          "time": "10:00",
+          "reasoning": "Low reading, not in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.36,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.036,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.167
+        },
+        {
+          "time": "10:30",
+          "reasoning": "Low reading, not in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.366,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.036,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.173
+        },
+        {
+          "time": "11:00",
+          "reasoning": "Low reading, in cooking window. Matches typical. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.434,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.036,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.215
+        },
+        {
+          "time": "11:30",
+          "reasoning": "High reading, in cooking window. Likely induction burst. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 1.8,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.694,
+          "balance": {
+            "induction": 1.8,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.036,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.675
+        },
+        {
+          "time": "12:00",
+          "reasoning": "High reading, in cooking window. Likely induction burst. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 1.8,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.768,
+          "balance": {
+            "induction": 1.8,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.758
+        },
+        {
+          "time": "12:30",
+          "reasoning": "Moderate reading, in cooking window. Likely induction residual. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 0.325,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.782,
+          "balance": {
+            "induction": 0.325,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.247
+        },
+        {
+          "time": "13:00",
+          "reasoning": "Low reading, in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.268,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.058
+        },
+        {
+          "time": "13:30",
+          "reasoning": "Low reading, in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.272,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.062
+        },
+        {
+          "time": "14:00",
+          "reasoning": "Low reading, in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.284,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.074
+        },
+        {
+          "time": "14:30",
+          "reasoning": "Moderate-high reading, in cooking window. Likely induction burst. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 0.85,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.308,
+          "balance": {
+            "induction": 0.85,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.248
+        },
+        {
+          "time": "15:00",
+          "reasoning": "Low reading, not in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.33,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.146
+        },
+        {
+          "time": "15:30",
+          "reasoning": "Low reading, not in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.296,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.112
+        },
+        {
+          "time": "16:00",
+          "reasoning": "Low reading, not in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.318,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.134
+        },
+        {
+          "time": "16:30",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 1.683,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.06,
+          "flags": [
+            "DURATION FLAG: ev ran 1 slot(s), below the 4-slot minimum for a real charging session"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 1.683,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.027,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.193
+        },
+        {
+          "time": "17:00",
+          "reasoning": "Low reading, in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.426,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.063
+        },
+        {
+          "time": "17:30",
+          "reasoning": "High reading, in cooking window. Likely induction burst. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 1.8,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.504,
+          "balance": {
+            "induction": 1.8,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.341
+        },
+        {
+          "time": "18:00",
+          "reasoning": "Low reading, in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.406,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.043
+        },
+        {
+          "time": "18:30",
+          "reasoning": "Moderate reading, in cooking window. Likely induction burst. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 0.55,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.922,
+          "balance": {
+            "induction": 0.55,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.009
+        },
+        {
+          "time": "19:00",
+          "reasoning": "High reading, in cooking window. Likely induction burst. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 1.8,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.626,
+          "balance": {
+            "induction": 1.8,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.463
+        },
+        {
+          "time": "19:30",
+          "reasoning": "Very high reading, in cooking window. Likely induction+AC. Verdict: induction+AC.",
+          "induction": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 1.8,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 1.58,
+            "units_running": 1
+          },
+          "actual_kw": 3.714,
+          "flags": [
+            "AC LEAN FLAG: ac active for a single isolated slot; AC usually runs an hour or more (2+ slots), so this is more likely cooking or noise - check"
+          ],
+          "balance": {
+            "induction": 1.8,
+            "ev": 0.0,
+            "ac": 1.58,
+            "fan": 0.028,
+            "other:Television": 0.166,
+            "fridge": 0.116,
+            "other:Mixer": 0.025
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "20:00",
+          "reasoning": "Moderate-high reading, in cooking window. Likely induction burst. Verdict: induction.",
+          "induction": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 1.031,
+            "trend": "within_day"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.366,
+          "balance": {
+            "induction": 1.031,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.028,
+            "other:Television": 0.166,
+            "fridge": 0.116,
+            "other:Mixer": 0.025
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "20:30",
+          "reasoning": "Low reading, in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.578,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.215
+        },
+        {
+          "time": "21:00",
+          "reasoning": "Low reading, in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.564,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.201
+        },
+        {
+          "time": "21:30",
+          "reasoning": "Low reading, in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.562,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "fridge": 0.126,
+            "other:Mixer": 0.027
+          },
+          "unexplained_kw": 0.199
+        },
+        {
+          "time": "22:00",
+          "reasoning": "Low reading, not in cooking window. Matches ordinary floor. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.594,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.18,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.247
+        },
+        {
+          "time": "22:30",
+          "reasoning": "Moderate reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 0.736,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.054,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.736,
+            "ac": 0.0,
+            "fan": 0.037,
+            "other:Television": 0.165,
+            "fridge": 0.115,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "23:00",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 2.918,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.176,
+          "balance": {
+            "induction": 0.0,
+            "ev": 2.918,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.091
+        },
+        {
+          "time": "23:30",
+          "reasoning": "High reading, not in cooking window. Likely EV (sustained run). Verdict: EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 2.69,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.95,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.948,
+          "balance": {
+            "induction": 0.0,
+            "ev": 2.69,
+            "ac": 0.0,
+            "fan": 0.04,
+            "other:Television": 0.0,
+            "fridge": 0.126,
+            "other:Mixer": 0.001
+          },
+          "unexplained_kw": 0.091
+        }
+      ],
+      "day_warnings": [
+        "DAY-LEVEL FLAG: induction is marked in 16 of 48 slots (8 hours of cooking) - more than a normal day; check"
+      ],
+      "day_energy_kwh": {
+        "induction": 7.553,
+        "ev": 23.506,
+        "ac": 0.79,
+        "fan": 0.744,
+        "other:Television": 1.301,
+        "fridge": 2.791,
+        "other:Mixer": 0.313,
+        "unexplained": 3.809,
+        "meter_total": 40.807
+      },
+      "retrieved_chunks": []
+    }
+  }
+}

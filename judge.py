@@ -21,12 +21,9 @@ Flow per consumer:
 The model is a judge and explainer, not a detector - it never sees raw
 readings, only the card and retrieved text.
 """
-import json, hashlib, time, os, re
-import jsonschema
-from openai import OpenAI
-from judge_config import (HF_ENDPOINT_URL, HF_TOKEN, MODEL_ID, PROMPT_VERSION,
-                           ENABLE_THINKING, TEMPERATURE, MAX_TOKENS, TIMEOUT_S,
-                           RETRIES, CACHE_PATH, RAG_TOP_K, SELF_REFLECT)
+import json, hashlib, os, re
+from judge_config import (MODEL_ID, PROMPT_VERSION, CACHE_PATH, RAG_TOP_K, SELF_REFLECT)
+from bedrock_client import converse_json
 from config import OUT_PATH
 from rag_store import RagStore, seed_reference_docs, build_retrieval_query, format_search_results, index_verdict_as_document
 
@@ -127,28 +124,8 @@ Model Instructions:
 - List up to 4 short reflection_notes explaining what you checked and any changes."""
 
 
-def _client():
-    return OpenAI(base_url=HF_ENDPOINT_URL.rstrip("/"), api_key=HF_TOKEN, timeout=TIMEOUT_S)
-
 def _call(system, user, schema, schema_name):
-    client = _client()
-    last_err = None
-    for attempt in range(RETRIES):
-        try:
-            r = client.chat.completions.create(
-                model=MODEL_ID, temperature=TEMPERATURE, max_tokens=MAX_TOKENS,
-                messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
-                extra_body={"chat_template_kwargs": {"enable_thinking": ENABLE_THINKING}},
-                response_format={"type": "json_schema",
-                                  "json_schema": {"name": schema_name, "schema": schema, "strict": True}},
-            )
-            raw = json.loads(r.choices[0].message.content)
-            jsonschema.validate(raw, schema)
-            return raw
-        except Exception as e:
-            last_err = e
-            time.sleep(2 ** attempt)
-    raise RuntimeError(f"{schema_name} call failed after {RETRIES} attempts: {last_err}")
+    return converse_json(system, user, schema, schema_name)
 
 
 CITATION_RE = re.compile(r"%\[(\d+)\]%")

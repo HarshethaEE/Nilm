@@ -1,0 +1,3484 @@
+{
+  "scno": "11132600VS006288",
+  "days": {
+    "2026-07-02": {
+      "slots": [
+        {
+          "time": "00:00",
+          "reasoning": "Reading 0.46kW is within typical range (0.435kW), below max_without_ev_kw (1.72kW). No significant excess for induction, EV or AC. ordinary_floor_kw is 0.274kW, leaving minimal headroom.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.46,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.388,
+          "flags": [
+            "CALIBRATION: ordinary-equipment scale x1.80 from this day's 44 quiet slots"
+          ]
+        },
+        {
+          "time": "00:30",
+          "reasoning": "Reading 0.414kW matches typical_kw_this_slot (0.422kW). Below max_without_ev_kw (1.72kW). No excess for induction, EV or AC. Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.414,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.342
+        },
+        {
+          "time": "01:00",
+          "reasoning": "Reading 0.412kW is typical (0.418kW). Below max_without_ev_kw (1.72kW). No excess for induction, EV or AC. Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.412,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.34
+        },
+        {
+          "time": "01:30",
+          "reasoning": "Reading 0.41kW is typical (0.417kW). Below max_without_ev_kw (1.72kW). No excess for induction, EV or AC. Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.41,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.338
+        },
+        {
+          "time": "02:00",
+          "reasoning": "Reading 0.41kW is typical (0.416kW). Below max_without_ev_kw (1.72kW). No excess for induction, EV or AC. Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.41,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.338
+        },
+        {
+          "time": "02:30",
+          "reasoning": "Reading 0.41kW is typical (0.416kW). Below max_without_ev_kw (1.72kW). No excess for induction, EV or AC. Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.41,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.338
+        },
+        {
+          "time": "03:00",
+          "reasoning": "Reading 0.412kW is typical (0.415kW). Below max_without_ev_kw (1.72kW). No excess for induction, EV or AC. Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.412,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.34
+        },
+        {
+          "time": "03:30",
+          "reasoning": "Reading 0.378kW is below typical (0.415kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.378,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.306
+        },
+        {
+          "time": "04:00",
+          "reasoning": "Reading 0.41kW is typical (0.415kW). Below max_without_ev_kw (1.72kW). No excess for induction, EV or AC. Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.41,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.338
+        },
+        {
+          "time": "04:30",
+          "reasoning": "Reading 0.41kW is below typical (0.42kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.41,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.338
+        },
+        {
+          "time": "05:00",
+          "reasoning": "Reading 0.41kW is below typical (0.423kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.41,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.291
+        },
+        {
+          "time": "05:30",
+          "reasoning": "Reading 0.402kW is far below typical (1.169kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.402,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.025,
+            "lighting:Bulb": 0.016,
+            "fan": 0.021,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.34
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "06:00",
+          "reasoning": "Reading 3.654kW exceeds max_without_ev_kw (1.72kW). Times_above_max_without_ev includes this slot. High sustained plateau indicates EV charging.",
+          "induction": {
+            "active": false,
+            "confidence": 0.9,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.654,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.65kW is below the EV threshold of 6.60kW (1.8 x typical 3.67kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "BUDGET FLAG: kw=3.65 is above the most this household's declared equipment could draw at once (1.72kW), so an EV (or a data error) is required - the run is 3 slot(s), under the 4-slot minimum, so it was not auto-marked",
+            "EV CREDITED: inside an EV window there is 3.08kW of headroom beyond the day's floor, ac and induction, in a 6-slot run; credited to ev (3.08kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 3.65kW is below the EV threshold of 6.60kW (1.8 x typical 3.67kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.483
+          },
+          "unexplained_kw": 3.057
+        },
+        {
+          "time": "06:30",
+          "reasoning": "Reading 3.714kW exceeds max_without_ev_kw (1.72kW). Times_above_max_without_ev includes this slot. High sustained plateau indicates EV charging.",
+          "induction": {
+            "active": false,
+            "confidence": 0.9,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.714,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.71kW is below the EV threshold of 6.34kW (1.8 x typical 3.52kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "BUDGET FLAG: kw=3.71 is above the most this household's declared equipment could draw at once (1.72kW), so an EV (or a data error) is required - the run is 3 slot(s), under the 4-slot minimum, so it was not auto-marked",
+            "EV CREDITED: inside an EV window there is 3.14kW of headroom beyond the day's floor, ac and induction, in a 6-slot run; credited to ev (3.14kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 3.71kW is below the EV threshold of 6.34kW (1.8 x typical 3.52kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.483
+          },
+          "unexplained_kw": 3.117
+        },
+        {
+          "time": "07:00",
+          "reasoning": "Reading 1.536kW is below max_without_ev_kw (1.72kW). Matches typical_kw_this_slot (1.661kW). No clear excess for induction, EV or AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.536,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.483
+          },
+          "unexplained_kw": 0.992,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 0.96kW of headroom beyond the day's floor, ac and induction, in a 6-slot run; credited to ev (0.96kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.54kW is below the EV threshold of 2.99kW (1.8 x typical 1.66kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "07:30",
+          "reasoning": "Reading 1.138kW is below max_without_ev_kw (1.72kW). Matches typical_kw_this_slot (1.028kW). No clear excess for induction, EV or AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.138,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.483
+          },
+          "unexplained_kw": 0.594,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 0.56kW of headroom beyond the day's floor, ac and induction, in a 6-slot run; credited to ev (0.56kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.14kW is below the EV threshold of 1.85kW (1.8 x typical 1.03kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "08:00",
+          "reasoning": "Reading 2.302kW exceeds max_without_ev_kw (1.72kW). Times_above_max_without_ev includes this slot. Sustained high reading suggests EV charging.",
+          "induction": {
+            "active": false,
+            "confidence": 0.9,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.302,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 2.30kW is below the EV threshold of 3.64kW (1.8 x typical 2.02kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "BUDGET FLAG: kw=2.30 is above the most this household's declared equipment could draw at once (1.72kW), so an EV (or a data error) is required - the run is 1 slot(s), under the 4-slot minimum, so it was not auto-marked",
+            "EV CREDITED: inside an EV window there is 1.73kW of headroom beyond the day's floor, ac and induction, in a 6-slot run; credited to ev (1.73kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 2.30kW is below the EV threshold of 3.64kW (1.8 x typical 2.02kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 2.211
+        },
+        {
+          "time": "08:30",
+          "reasoning": "Reading 1.086kW is below max_without_ev_kw (1.72kW). Matches typical_kw_this_slot (0.5kW). No clear excess for induction, EV or AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.28,
+            "attributed_kw": 0.512,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.086,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.512,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.483,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 0.51kW of headroom beyond the day's floor, ac and induction, in a 6-slot run; credited to ev (0.51kW, low confidence)",
+            "TIMING LEAN: ev run starts 08:30, before the usual evening/night start - confidence lowered, label kept",
+            "DURATION FLAG: ev ran 1 slot(s), below the 4-slot minimum for a real charging session"
+          ]
+        },
+        {
+          "time": "09:00",
+          "reasoning": "Reading 0.338kW is below typical (0.44kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.338,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.211
+        },
+        {
+          "time": "09:30",
+          "reasoning": "Reading 0.31kW is below typical (0.401kW) and very close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.31,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.215
+        },
+        {
+          "time": "10:00",
+          "reasoning": "Reading 0.332kW is below typical (0.366kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.332,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.237
+        },
+        {
+          "time": "10:30",
+          "reasoning": "Reading 0.312kW is below typical (0.379kW) and very close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.312,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.217
+        },
+        {
+          "time": "11:00",
+          "reasoning": "Reading 0.4kW is below typical (0.414kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW). Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.4,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.283
+        },
+        {
+          "time": "11:30",
+          "reasoning": "Reading 0.4kW is below typical (0.418kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW). Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.4,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.283
+        },
+        {
+          "time": "12:00",
+          "reasoning": "Reading 2.2kW exceeds max_without_ev_kw (1.72kW). Times_above_max_without_ev includes this slot. Sustained high reading suggests EV charging.",
+          "induction": {
+            "active": false,
+            "confidence": 0.9,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.63,
+            "attributed_kw": 1.926,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.2,
+          "balance": {
+            "induction": 0.0,
+            "ev": 1.926,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.166,
+          "flags": [
+            "TIMING LEAN: ev run starts 12:00, before the usual evening/night start - confidence lowered, label kept",
+            "DURATION FLAG: ev ran 2 slot(s), below the 4-slot minimum for a real charging session"
+          ]
+        },
+        {
+          "time": "12:30",
+          "reasoning": "Reading 3.696kW exceeds max_without_ev_kw (1.72kW). Times_above_max_without_ev includes this slot. High sustained plateau indicates EV charging.",
+          "induction": {
+            "active": false,
+            "confidence": 0.9,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.66,
+            "attributed_kw": 3.422,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.696,
+          "balance": {
+            "induction": 0.0,
+            "ev": 3.422,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.166,
+          "flags": [
+            "DURATION FLAG: ev ran 2 slot(s), below the 4-slot minimum for a real charging session"
+          ]
+        },
+        {
+          "time": "13:00",
+          "reasoning": "Reading 3.364kW exceeds max_without_ev_kw (1.72kW). Times_above_max_without_ev includes this slot. High sustained plateau indicates EV charging.",
+          "induction": {
+            "active": false,
+            "confidence": 0.9,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.364,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.36kW is below the EV threshold of 5.99kW (1.8 x typical 3.33kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "BUDGET FLAG: kw=3.36 is above the most this household's declared equipment could draw at once (1.72kW), so an EV (or a data error) is required - the run is 3 slot(s), under the 4-slot minimum, so it was not auto-marked"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 3.256
+        },
+        {
+          "time": "13:30",
+          "reasoning": "Reading 0.404kW is below typical (3.279kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.404,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.318
+        },
+        {
+          "time": "14:00",
+          "reasoning": "Reading 0.282kW is below typical (1.842kW) and very close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.282,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.196
+        },
+        {
+          "time": "14:30",
+          "reasoning": "Reading 0.36kW is below typical (0.416kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.36,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.274
+        },
+        {
+          "time": "15:00",
+          "reasoning": "Reading 0.334kW is below typical (0.336kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW). Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.334,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.248
+        },
+        {
+          "time": "15:30",
+          "reasoning": "Reading 0.274kW equals ordinary_floor_kw. No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.274,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.188
+        },
+        {
+          "time": "16:00",
+          "reasoning": "Reading 0.398kW is below typical (0.366kW) but close to ordinary_floor_kw (0.274kW). No significant excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.398,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.312
+        },
+        {
+          "time": "16:30",
+          "reasoning": "Reading 0.364kW is below typical (0.373kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.364,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.278
+        },
+        {
+          "time": "17:00",
+          "reasoning": "Reading 0.324kW is below typical (0.381kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.324,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.002,
+            "lighting:Bulb": 0.001,
+            "fan": 0.012,
+            "other:Television": 0.097,
+            "other:Mixer": 0.017,
+            "motor": 0.195
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "17:30",
+          "reasoning": "Reading 0.8kW is below typical (0.501kW) but exceeds ordinary_floor_kw (0.274kW). No clear indication of induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.8,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.05,
+            "lighting:Bulb": 0.032,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.032,
+            "motor": 0.362
+          },
+          "unexplained_kw": 0.121
+        },
+        {
+          "time": "18:00",
+          "reasoning": "Reading 3.616kW exceeds max_without_ev_kw (1.72kW). Times_above_max_without_ev includes this slot. High sustained plateau indicates EV charging.",
+          "induction": {
+            "active": false,
+            "confidence": 0.9,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.95,
+            "attributed_kw": 3.342,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.616,
+          "balance": {
+            "induction": 0.0,
+            "ev": 3.342,
+            "ac": 0.0,
+            "lighting:Tube light": 0.02,
+            "lighting:Bulb": 0.013,
+            "fan": 0.009,
+            "other:Television": 0.073,
+            "other:Mixer": 0.013,
+            "motor": 0.146
+          },
+          "unexplained_kw": 0.0,
+          "flags": [
+            "DURATION FLAG: ev ran 1 slot(s), below the 4-slot minimum for a real charging session"
+          ]
+        },
+        {
+          "time": "18:30",
+          "reasoning": "Reading 1.136kW is below max_without_ev_kw (1.72kW). Matches typical_kw_this_slot (1.758kW). No clear excess for induction, EV or AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.136,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.05,
+            "lighting:Bulb": 0.032,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.032,
+            "motor": 0.362
+          },
+          "unexplained_kw": 0.457
+        },
+        {
+          "time": "19:00",
+          "reasoning": "Reading 0.554kW is below typical (0.814kW) and close to ordinary_floor_kw (0.274kW). No excess for induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.554,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.172
+        },
+        {
+          "time": "19:30",
+          "reasoning": "Reading 0.568kW is below typical (0.736kW) and exceeds ordinary_floor_kw (0.274kW). No clear indication of induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.568,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.186
+        },
+        {
+          "time": "20:00",
+          "reasoning": "Reading 0.666kW is below typical (0.699kW) and exceeds ordinary_floor_kw (0.274kW). No clear indication of induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.666,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.284
+        },
+        {
+          "time": "20:30",
+          "reasoning": "Reading 0.7kW is above typical (0.684kW) and exceeds ordinary_floor_kw (0.274kW). No clear indication of induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.7,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.35
+        },
+        {
+          "time": "21:00",
+          "reasoning": "Reading 0.602kW is below typical (0.671kW) and exceeds ordinary_floor_kw (0.274kW). No clear indication of induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.602,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.252
+        },
+        {
+          "time": "21:30",
+          "reasoning": "Reading 0.634kW is below typical (0.671kW) and exceeds ordinary_floor_kw (0.274kW). No clear indication of induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.634,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.284
+        },
+        {
+          "time": "22:00",
+          "reasoning": "Reading 0.608kW is below typical (0.687kW) and exceeds ordinary_floor_kw (0.274kW). No clear indication of induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.608,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.251
+        },
+        {
+          "time": "22:30",
+          "reasoning": "Reading 0.504kW is below typical (0.566kW) and exceeds ordinary_floor_kw (0.274kW). No clear indication of induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.504,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.205
+        },
+        {
+          "time": "23:00",
+          "reasoning": "Reading 0.534kW is above typical (0.498kW) and exceeds ordinary_floor_kw (0.274kW). No clear indication of induction, EV or AC. Below max_without_ev_kw (1.72kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.534,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.415
+        },
+        {
+          "time": "23:30",
+          "reasoning": "Reading 0.47kW matches typical_kw_this_slot (0.47kW). Below max_without_ev_kw (1.72kW). No excess for induction, EV or AC. Close to ordinary_floor_kw (0.274kW).",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.47,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.351
+        }
+      ],
+      "day_warnings": [],
+      "day_energy_kwh": {
+        "induction": 0.0,
+        "ev": 4.601,
+        "ac": 0.0,
+        "lighting:Tube light": 0.508,
+        "lighting:Bulb": 0.319,
+        "fan": 0.591,
+        "other:Television": 1.228,
+        "other:Mixer": 0.262,
+        "motor": 2.253,
+        "unexplained": 12.163,
+        "meter_total": 21.926
+      },
+      "retrieved_chunks": []
+    },
+    "2026-07-03": {
+      "slots": [
+        {
+          "time": "00:00",
+          "reasoning": "Reading 0.424kW matches prev_day_tail_kw=0.47kW closely. Below max_ac_plus_other_kw=1.72kW, no EV needed. No cooking window. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.424,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.352,
+          "flags": [
+            "CALIBRATION: ordinary-equipment scale x1.80 from this day's 45 quiet slots"
+          ]
+        },
+        {
+          "time": "00:30",
+          "reasoning": "Reading 0.422kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.422,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.35
+        },
+        {
+          "time": "01:00",
+          "reasoning": "Reading 0.424kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.424,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.352
+        },
+        {
+          "time": "01:30",
+          "reasoning": "Reading 0.42kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.42,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.348
+        },
+        {
+          "time": "02:00",
+          "reasoning": "Reading 0.42kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.42,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.348
+        },
+        {
+          "time": "02:30",
+          "reasoning": "Reading 0.422kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.422,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.35
+        },
+        {
+          "time": "03:00",
+          "reasoning": "Reading 0.422kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.422,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.35
+        },
+        {
+          "time": "03:30",
+          "reasoning": "Reading 0.422kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.422,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.35
+        },
+        {
+          "time": "04:00",
+          "reasoning": "Reading 0.422kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.422,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.35
+        },
+        {
+          "time": "04:30",
+          "reasoning": "Reading 0.424kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.424,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.005,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.352
+        },
+        {
+          "time": "05:00",
+          "reasoning": "Reading 0.44kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.44,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.321
+        },
+        {
+          "time": "05:30",
+          "reasoning": "Reading 0.844kW exceeds typical=1.169kW but is below max_ac_plus_other_kw=1.72kW. No cooking window. Could be AC or EV. Not sustained. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.844,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.483
+          },
+          "unexplained_kw": 0.272
+        },
+        {
+          "time": "06:00",
+          "reasoning": "Reading 3.788kW > max_ac_plus_other_kw=1.72kW. Times_above_max_without_ev includes this slot. Needs EV. Flat plateau. EV window. Verdict: ev only.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.788,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.79kW is below the EV threshold of 6.60kW (1.8 x typical 3.67kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "BUDGET FLAG: kw=3.79 is above the most this household's declared equipment could draw at once (1.72kW), so an EV (or a data error) is required - the run is 3 slot(s), under the 4-slot minimum, so it was not auto-marked"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.483
+          },
+          "unexplained_kw": 3.191
+        },
+        {
+          "time": "06:30",
+          "reasoning": "Reading 3.67kW > max_ac_plus_other_kw=1.72kW. Times_above_max_without_ev includes this slot. Needs EV. Flat plateau. EV window. Verdict: ev only.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.67,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.67kW is below the EV threshold of 6.34kW (1.8 x typical 3.52kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "BUDGET FLAG: kw=3.67 is above the most this household's declared equipment could draw at once (1.72kW), so an EV (or a data error) is required - the run is 3 slot(s), under the 4-slot minimum, so it was not auto-marked"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.483
+          },
+          "unexplained_kw": 3.073
+        },
+        {
+          "time": "07:00",
+          "reasoning": "Reading 2.888kW > max_ac_plus_other_kw=1.72kW. Times_above_max_without_ev includes this slot. Needs EV. Flat plateau. EV window. Verdict: ev only.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.888,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 2.89kW is below the EV threshold of 2.99kW (1.8 x typical 1.66kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "BUDGET FLAG: kw=2.89 is above the most this household's declared equipment could draw at once (1.72kW), so an EV (or a data error) is required - the run is 3 slot(s), under the 4-slot minimum, so it was not auto-marked"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.483
+          },
+          "unexplained_kw": 2.344
+        },
+        {
+          "time": "07:30",
+          "reasoning": "Reading 0.424kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.424,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.003,
+            "lighting:Bulb": 0.002,
+            "fan": 0.018,
+            "other:Television": 0.0,
+            "other:Mixer": 0.025,
+            "motor": 0.377
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "08:00",
+          "reasoning": "Reading 1.864kW > max_ac_plus_other_kw=1.72kW. Times_above_max_without_ev includes this slot. Needs EV. EV window. Verdict: ev only.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.864,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 1.86kW is below the EV threshold of 3.64kW (1.8 x typical 2.02kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "BUDGET FLAG: kw=1.86 is above the most this household's declared equipment could draw at once (1.72kW), so an EV (or a data error) is required - the run is 1 slot(s), under the 4-slot minimum, so it was not auto-marked"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 1.773
+        },
+        {
+          "time": "08:30",
+          "reasoning": "Reading 0.696kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.696,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.0,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.605
+        },
+        {
+          "time": "09:00",
+          "reasoning": "Reading 0.446kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.446,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.319
+        },
+        {
+          "time": "09:30",
+          "reasoning": "Reading 0.434kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.434,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.339
+        },
+        {
+          "time": "10:00",
+          "reasoning": "Reading 0.356kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.356,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.261
+        },
+        {
+          "time": "10:30",
+          "reasoning": "Reading 0.412kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.412,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.317
+        },
+        {
+          "time": "11:00",
+          "reasoning": "Reading 0.37kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.37,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.253
+        },
+        {
+          "time": "11:30",
+          "reasoning": "Reading 0.394kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.394,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.036,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.277
+        },
+        {
+          "time": "12:00",
+          "reasoning": "Reading 0.298kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.298,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.19
+        },
+        {
+          "time": "12:30",
+          "reasoning": "Reading 0.254kW equals ordinary_floor_kw. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.254,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.146
+        },
+        {
+          "time": "13:00",
+          "reasoning": "Reading 0.37kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.37,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.022,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.262
+        },
+        {
+          "time": "13:30",
+          "reasoning": "Reading 3.218kW > max_ac_plus_other_kw=1.72kW. Times_above_max_without_ev includes this slot. Needs EV. Not in EV window. Verdict: ev only.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.218,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.22kW is below the EV threshold of 5.90kW (1.8 x typical 3.28kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "BUDGET FLAG: kw=3.22 is above the most this household's declared equipment could draw at once (1.72kW), so an EV (or a data error) is required - the run is 3 slot(s), under the 4-slot minimum, so it was not auto-marked"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 3.132
+        },
+        {
+          "time": "14:00",
+          "reasoning": "Reading 3.606kW > max_ac_plus_other_kw=1.72kW. Times_above_max_without_ev includes this slot. Needs EV. Not in EV window. Verdict: ev only.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.63,
+            "attributed_kw": 3.352,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.606,
+          "balance": {
+            "induction": 0.0,
+            "ev": 3.352,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.168,
+          "flags": [
+            "TIMING LEAN: ev run starts 14:00, before the usual evening/night start - confidence lowered, label kept",
+            "DURATION FLAG: ev ran 2 slot(s), below the 4-slot minimum for a real charging session"
+          ]
+        },
+        {
+          "time": "14:30",
+          "reasoning": "Reading 3.364kW > max_ac_plus_other_kw=1.72kW. Times_above_max_without_ev includes this slot. Needs EV. Not in EV window. Verdict: ev only.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.63,
+            "attributed_kw": 3.11,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.364,
+          "balance": {
+            "induction": 0.0,
+            "ev": 3.11,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.168,
+          "flags": [
+            "DURATION FLAG: ev ran 2 slot(s), below the 4-slot minimum for a real charging session"
+          ]
+        },
+        {
+          "time": "15:00",
+          "reasoning": "Reading 0.304kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.304,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.218
+        },
+        {
+          "time": "15:30",
+          "reasoning": "Reading 0.436kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.436,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.35
+        },
+        {
+          "time": "16:00",
+          "reasoning": "Reading 0.384kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.384,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.298
+        },
+        {
+          "time": "16:30",
+          "reasoning": "Reading 0.328kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.328,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.023,
+            "other:Television": 0.027,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.242
+        },
+        {
+          "time": "17:00",
+          "reasoning": "Reading 0.254kW equals ordinary_floor_kw. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.254,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.002,
+            "lighting:Bulb": 0.001,
+            "fan": 0.01,
+            "other:Television": 0.076,
+            "other:Mixer": 0.014,
+            "motor": 0.153
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "17:30",
+          "reasoning": "Reading 0.428kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.428,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.032,
+            "lighting:Bulb": 0.02,
+            "fan": 0.014,
+            "other:Television": 0.113,
+            "other:Mixer": 0.02,
+            "motor": 0.228
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "18:00",
+          "reasoning": "Reading 2.9kW > max_ac_plus_other_kw=1.72kW. Times_above_max_without_ev includes this slot. Needs EV. EV window. Verdict: ev only.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.9,
+            "attributed_kw": 2.646,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.9,
+          "balance": {
+            "induction": 0.0,
+            "ev": 2.646,
+            "ac": 0.0,
+            "lighting:Tube light": 0.019,
+            "lighting:Bulb": 0.012,
+            "fan": 0.008,
+            "other:Television": 0.067,
+            "other:Mixer": 0.012,
+            "motor": 0.135
+          },
+          "unexplained_kw": 0.001,
+          "flags": [
+            "DURATION FLAG: ev ran 1 slot(s), below the 4-slot minimum for a real charging session"
+          ]
+        },
+        {
+          "time": "18:30",
+          "reasoning": "Reading 0.552kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.552,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.041,
+            "lighting:Bulb": 0.026,
+            "fan": 0.018,
+            "other:Television": 0.146,
+            "other:Mixer": 0.026,
+            "motor": 0.294
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "19:00",
+          "reasoning": "Reading 0.732kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.732,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.35
+        },
+        {
+          "time": "19:30",
+          "reasoning": "Reading 0.732kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.732,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.35
+        },
+        {
+          "time": "20:00",
+          "reasoning": "Reading 0.762kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.762,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.032,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.38
+        },
+        {
+          "time": "20:30",
+          "reasoning": "Reading 0.79kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.79,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.44
+        },
+        {
+          "time": "21:00",
+          "reasoning": "Reading 0.762kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.762,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.412
+        },
+        {
+          "time": "21:30",
+          "reasoning": "Reading 0.652kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.652,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.023,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.302
+        },
+        {
+          "time": "22:00",
+          "reasoning": "Reading 0.648kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.648,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.072,
+            "lighting:Bulb": 0.045,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.291
+        },
+        {
+          "time": "22:30",
+          "reasoning": "Reading 0.438kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.438,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.03,
+            "other:Television": 0.18,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.139
+        },
+        {
+          "time": "23:00",
+          "reasoning": "Reading 0.446kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.446,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.327
+        },
+        {
+          "time": "23:30",
+          "reasoning": "Reading 0.484kW is below max_ac_plus_other_kw=1.72kW. No cooking window. Flat and low. Matches next_day_head_kw. Verdict: nothing active.",
+          "induction": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.1,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.484,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.023,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "other:Mixer": 0.0,
+            "motor": 0.03
+          },
+          "unexplained_kw": 0.365
+        }
+      ],
+      "day_warnings": [],
+      "day_energy_kwh": {
+        "induction": 0.0,
+        "ev": 4.554,
+        "ac": 0.0,
+        "lighting:Tube light": 0.499,
+        "lighting:Bulb": 0.312,
+        "fan": 0.585,
+        "other:Television": 1.164,
+        "other:Mixer": 0.247,
+        "motor": 2.144,
+        "unexplained": 12.69,
+        "meter_total": 22.195
+      },
+      "retrieved_chunks": []
+    }
+  }
+}

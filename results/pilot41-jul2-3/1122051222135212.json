@@ -1,0 +1,3688 @@
+{
+  "scno": "1122051222135212",
+  "days": {
+    "2026-07-02": {
+      "slots": [
+        {
+          "time": "00:00",
+          "reasoning": "Reading 3.834kW exceeds typical 3.483kW. In EV window. Headroom: 3.834 - 0.236 (floor) - 0 (AC) - 0 (induction) = 3.598kW. Sustained run likely EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.598,
+            "units_running": 2
+          },
+          "actual_kw": 3.834,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.83kW is below the EV threshold of 6.27kW (1.8 x typical 3.48kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.83 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed",
+            "CALIBRATION: ordinary-equipment scale x1.80 from this day's 22 quiet slots"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.598,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "00:30",
+          "reasoning": "Reading 3.83kW similar to previous. In EV window. Consistent with ongoing EV charging plateau.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.594,
+            "units_running": 2
+          },
+          "actual_kw": 3.83,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.83kW is below the EV threshold of 6.20kW (1.8 x typical 3.44kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.83 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.594,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "01:00",
+          "reasoning": "Reading 3.768kW continues stable plateau. In EV window. Fits EV charging profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.532,
+            "units_running": 2
+          },
+          "actual_kw": 3.768,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.77kW is below the EV threshold of 6.18kW (1.8 x typical 3.43kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.77 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.532,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "01:30",
+          "reasoning": "Reading 3.748kW continues stable plateau. In EV window. Fits EV charging profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.512,
+            "units_running": 2
+          },
+          "actual_kw": 3.748,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.75kW is below the EV threshold of 6.06kW (1.8 x typical 3.37kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.75 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.512,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "02:00",
+          "reasoning": "Reading 3.804kW continues stable plateau. In EV window. Fits EV charging profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.568,
+            "units_running": 2
+          },
+          "actual_kw": 3.804,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.80kW is below the EV threshold of 6.01kW (1.8 x typical 3.34kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.80 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.568,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "02:30",
+          "reasoning": "Reading 3.824kW continues stable plateau. In EV window. Fits EV charging profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.588,
+            "units_running": 2
+          },
+          "actual_kw": 3.824,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.82kW is below the EV threshold of 5.98kW (1.8 x typical 3.32kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.82 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.588,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "03:00",
+          "reasoning": "Reading 3.672kW continues stable plateau. In EV window. Fits EV charging profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.436,
+            "units_running": 2
+          },
+          "actual_kw": 3.672,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.67kW is below the EV threshold of 5.80kW (1.8 x typical 3.22kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.67 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.436,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "03:30",
+          "reasoning": "Reading 3.694kW continues stable plateau. In EV window. Fits EV charging profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.458,
+            "units_running": 2
+          },
+          "actual_kw": 3.694,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.69kW is below the EV threshold of 5.77kW (1.8 x typical 3.21kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.69 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.458,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "04:00",
+          "reasoning": "Reading 3.508kW continues stable plateau. In EV window. Fits EV charging profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.272,
+            "units_running": 2
+          },
+          "actual_kw": 3.508,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.51kW is below the EV threshold of 5.65kW (1.8 x typical 3.14kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.51 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.272,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "04:30",
+          "reasoning": "Reading 3.516kW continues stable plateau. In EV window. Fits EV charging profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.28,
+            "units_running": 2
+          },
+          "actual_kw": 3.516,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.52kW is below the EV threshold of 5.64kW (1.8 x typical 3.13kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.52 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.28,
+            "lighting:Tube light": 0.007,
+            "lighting:Bulb": 0.003,
+            "fan": 0.111,
+            "other:Television": 0.0,
+            "fridge": 0.115,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "05:00",
+          "reasoning": "Reading 3.612kW continues stable plateau. In EV window. Fits EV charging profile.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.376,
+            "units_running": 2
+          },
+          "actual_kw": 3.612,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.61kW is below the EV threshold of 5.69kW (1.8 x typical 3.16kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.61 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.376,
+            "lighting:Tube light": 0.028,
+            "lighting:Bulb": 0.014,
+            "fan": 0.095,
+            "other:Television": 0.0,
+            "fridge": 0.099,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "05:30",
+          "reasoning": "Reading 3.306kW drops from plateau but still high. In EV window. Likely end of EV charging session.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.07,
+            "units_running": 2
+          },
+          "actual_kw": 3.306,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.31kW is below the EV threshold of 5.42kW (1.8 x typical 3.01kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.31 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.07,
+            "lighting:Tube light": 0.028,
+            "lighting:Bulb": 0.014,
+            "fan": 0.095,
+            "other:Television": 0.0,
+            "fridge": 0.099,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "06:00",
+          "reasoning": "Reading 3.41kW stable. In EV window. Could be residual EV or AC activity, but no clear steps for AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.174,
+            "units_running": 2
+          },
+          "actual_kw": 3.41,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.41kW is below the EV threshold of 5.43kW (1.8 x typical 3.02kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CONTINUITY-MARKED AC: kw=3.41 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.174,
+            "lighting:Tube light": 0.012,
+            "lighting:Bulb": 0.006,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "fridge": 0.042,
+            "other:Mixer": 0.021,
+            "other:Washing machine": 0.125
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "06:30",
+          "reasoning": "Reading 2.744kW drops significantly. In EV window. Below sustained EV levels. Possible AC activity, but insufficient evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 2.508,
+            "units_running": 2
+          },
+          "actual_kw": 2.744,
+          "flags": [
+            "CONTINUITY-MARKED AC: kw=2.74 continues the 3.89kW level from before midnight; the model left ac off here - a session doesn't stop being AC because the date changed"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 2.508,
+            "lighting:Tube light": 0.012,
+            "lighting:Bulb": 0.006,
+            "fan": 0.03,
+            "other:Television": 0.0,
+            "fridge": 0.042,
+            "other:Mixer": 0.021,
+            "other:Washing machine": 0.125
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "07:00",
+          "reasoning": "Reading 3.15kW increases. In EV window. No clear induction window. Could be AC or residual EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 2.914,
+            "units_running": 2
+          },
+          "actual_kw": 3.15,
+          "flags": [
+            "CONTINUITY-MARKED AC: kw=3.15 continues the 3.89kW level from before midnight"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 2.914,
+            "lighting:Tube light": 0.001,
+            "lighting:Bulb": 0.001,
+            "fan": 0.032,
+            "other:Television": 0.0,
+            "fridge": 0.045,
+            "other:Mixer": 0.023,
+            "other:Washing machine": 0.134
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "07:30",
+          "reasoning": "Reading 3.602kW continues increase. In EV window. Likely AC ramping up. Fits 2-3 units.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 3.366,
+            "units_running": 2
+          },
+          "actual_kw": 3.602,
+          "flags": [
+            "CONTINUITY-MARKED AC: kw=3.60 continues the 3.89kW level from before midnight"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 3.366,
+            "lighting:Tube light": 0.001,
+            "lighting:Bulb": 0.001,
+            "fan": 0.032,
+            "other:Television": 0.0,
+            "fridge": 0.045,
+            "other:Mixer": 0.023,
+            "other:Washing machine": 0.134
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "08:00",
+          "reasoning": "Reading 1.184kW drops sharply. In EV window. Fits ordinary load. No induction, EV, or strong AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.184,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.472
+          },
+          "unexplained_kw": 0.353
+        },
+        {
+          "time": "08:30",
+          "reasoning": "Reading 0.888kW very low. In EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.888,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.472
+          },
+          "unexplained_kw": 0.057
+        },
+        {
+          "time": "09:00",
+          "reasoning": "Reading 0.382kW near floor. Not in EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.382,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.002,
+            "lighting:Bulb": 0.001,
+            "fan": 0.05,
+            "other:Television": 0.016,
+            "fridge": 0.069,
+            "other:Mixer": 0.036,
+            "other:Washing machine": 0.208
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "09:30",
+          "reasoning": "Reading 0.376kW near floor. Not in EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.376,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.002,
+            "lighting:Bulb": 0.001,
+            "fan": 0.054,
+            "other:Television": 0.017,
+            "fridge": 0.075,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.226
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "10:00",
+          "reasoning": "Reading 2.54kW elevated. Not in EV window. No induction window. Could be AC. Fits 1-2 units.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 2.304,
+            "units_running": 1
+          },
+          "actual_kw": 2.54,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 2.304,
+            "lighting:Tube light": 0.003,
+            "lighting:Bulb": 0.002,
+            "fan": 0.085,
+            "other:Television": 0.027,
+            "fridge": 0.119,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0,
+          "flags": [
+            "AC LEAN FLAG: ac active for a single isolated slot; AC usually runs an hour or more (2+ slots), so this is more likely cooking or noise - check"
+          ]
+        },
+        {
+          "time": "10:30",
+          "reasoning": "Reading 1.598kW moderate. Not in EV window. Fits ordinary load with possible minor AC. Insufficient for dedicated AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.598,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.036,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 1.284
+        },
+        {
+          "time": "11:00",
+          "reasoning": "Reading 2.326kW elevated. Not in EV window. No induction window. Could be AC. Fits 1-2 units.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 2.09,
+            "units_running": 1
+          },
+          "actual_kw": 2.326,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 2.09,
+            "lighting:Tube light": 0.003,
+            "lighting:Bulb": 0.001,
+            "fan": 0.073,
+            "other:Television": 0.023,
+            "fridge": 0.101,
+            "other:Mixer": 0.035,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0,
+          "flags": [
+            "AC LEAN FLAG: ac active for a single isolated slot; AC usually runs an hour or more (2+ slots), so this is more likely cooking or noise - check"
+          ]
+        },
+        {
+          "time": "11:30",
+          "reasoning": "Reading 1.244kW moderate. Not in EV window. Fits ordinary load. No strong AC or induction evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.244,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.036,
+            "fridge": 0.158,
+            "other:Mixer": 0.054,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.876
+        },
+        {
+          "time": "12:00",
+          "reasoning": "Reading 1.202kW moderate. Not in EV window. Fits ordinary load. No strong AC or induction evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.202,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.054,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.843
+        },
+        {
+          "time": "12:30",
+          "reasoning": "Reading 0.538kW low. Not in EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.538,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.054,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.179
+        },
+        {
+          "time": "13:00",
+          "reasoning": "Reading 0.334kW near floor. Not in EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.334,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.003,
+            "lighting:Bulb": 0.002,
+            "fan": 0.076,
+            "other:Television": 0.018,
+            "fridge": 0.105,
+            "other:Mixer": 0.036,
+            "other:Washing machine": 0.095
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "13:30",
+          "reasoning": "Reading 0.58kW low. Not in EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.58,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.142
+          },
+          "unexplained_kw": 0.133
+        },
+        {
+          "time": "14:00",
+          "reasoning": "Reading 0.904kW moderate. Not in EV window. Fits ordinary load. No strong AC or induction evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.904,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.142
+          },
+          "unexplained_kw": 0.457
+        },
+        {
+          "time": "14:30",
+          "reasoning": "Reading 1.332kW moderate. Not in EV window. Fits ordinary load. No strong AC or induction evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.332,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.142
+          },
+          "unexplained_kw": 0.885
+        },
+        {
+          "time": "15:00",
+          "reasoning": "Reading 1.294kW moderate. Not in EV window. Fits ordinary load. No strong AC or induction evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.294,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.142
+          },
+          "unexplained_kw": 0.847
+        },
+        {
+          "time": "15:30",
+          "reasoning": "Reading 2.248kW elevated. Not in EV window. No induction window. Could be AC. Fits 1-2 units.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 2.012,
+            "units_running": 1
+          },
+          "actual_kw": 2.248,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 2.012,
+            "lighting:Tube light": 0.002,
+            "lighting:Bulb": 0.001,
+            "fan": 0.06,
+            "other:Television": 0.014,
+            "fridge": 0.083,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.075
+          },
+          "unexplained_kw": 0.001,
+          "flags": [
+            "AC LEAN FLAG: ac active for a single isolated slot; AC usually runs an hour or more (2+ slots), so this is more likely cooking or noise - check"
+          ]
+        },
+        {
+          "time": "16:00",
+          "reasoning": "Reading 0.334kW near floor. Not in EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.334,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.029
+        },
+        {
+          "time": "16:30",
+          "reasoning": "Reading 0.296kW near floor. Not in EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.296,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.11,
+            "other:Television": 0.026,
+            "fridge": 0.153,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "17:00",
+          "reasoning": "Reading 0.236kW at floor. Not in EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.236,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.002,
+            "lighting:Bulb": 0.001,
+            "fan": 0.05,
+            "other:Television": 0.079,
+            "fridge": 0.069,
+            "other:Mixer": 0.035,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "17:30",
+          "reasoning": "Reading 0.354kW low. Not in EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.354,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.018,
+            "fan": 0.064,
+            "other:Television": 0.102,
+            "fridge": 0.089,
+            "other:Mixer": 0.046,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "18:00",
+          "reasoning": "Reading 0.37kW low. In EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.37,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.037,
+            "lighting:Bulb": 0.019,
+            "fan": 0.067,
+            "other:Television": 0.106,
+            "fridge": 0.093,
+            "other:Mixer": 0.048,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "18:30",
+          "reasoning": "Reading 0.376kW low. In EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.376,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.038,
+            "lighting:Bulb": 0.019,
+            "fan": 0.068,
+            "other:Television": 0.108,
+            "fridge": 0.095,
+            "other:Mixer": 0.049,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "19:00",
+          "reasoning": "Reading 0.446kW low. In EV window. Fits ordinary load. No induction, EV, or AC evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.446,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.06,
+            "lighting:Bulb": 0.03,
+            "fan": 0.076,
+            "other:Television": 0.12,
+            "fridge": 0.105,
+            "other:Mixer": 0.054,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "19:30",
+          "reasoning": "Reading 1.326kW moderate. In EV window. Fits ordinary load. No strong AC or induction evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.326,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.09,
+            "lighting:Bulb": 0.045,
+            "fan": 0.113,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.659
+        },
+        {
+          "time": "20:00",
+          "reasoning": "Reading 1.924kW elevated. In EV window. No induction window. Could be AC. Fits 1 unit.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.6,
+            "attributed_kw": 1.688,
+            "units_running": 1
+          },
+          "actual_kw": 1.924,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 1.688,
+            "lighting:Tube light": 0.032,
+            "lighting:Bulb": 0.016,
+            "fan": 0.04,
+            "other:Television": 0.064,
+            "fridge": 0.056,
+            "other:Mixer": 0.029,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "20:30",
+          "reasoning": "Reading 1.696kW elevated. In EV window. No induction window. Could be AC. Fits 1 unit.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.6,
+            "attributed_kw": 1.46,
+            "units_running": 1
+          },
+          "actual_kw": 1.696,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 1.46,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.018,
+            "fan": 0.046,
+            "other:Television": 0.073,
+            "fridge": 0.063,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "21:00",
+          "reasoning": "Reading 1.404kW moderate. In EV window. Fits ordinary load. No strong AC or induction evidence.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.404,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.09,
+            "lighting:Bulb": 0.045,
+            "fan": 0.113,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.818
+        },
+        {
+          "time": "21:30",
+          "reasoning": "Reading 2.078kW elevated. In EV window. No induction window. Could be AC. Fits 1 unit.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.6,
+            "attributed_kw": 1.842,
+            "units_running": 1
+          },
+          "actual_kw": 2.078,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 1.842,
+            "lighting:Tube light": 0.036,
+            "lighting:Bulb": 0.018,
+            "fan": 0.046,
+            "other:Television": 0.073,
+            "fridge": 0.063,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "22:00",
+          "reasoning": "Reading 2.658kW elevated. In EV window. No induction window. Could be AC. Fits 1-2 units.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.7,
+            "attributed_kw": 2.422,
+            "units_running": 1
+          },
+          "actual_kw": 2.658,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 2.422,
+            "lighting:Tube light": 0.034,
+            "lighting:Bulb": 0.017,
+            "fan": 0.057,
+            "other:Television": 0.068,
+            "fridge": 0.06,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "22:30",
+          "reasoning": "Reading 3.352kW high. In EV window. Exceeds max AC + other (7.7kW). Must include EV. Fits sustained EV plateau. Post-processing AC plausibility check: credited 2.79kW at low confidence because a 3-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 2.795,
+            "units_running": 2
+          },
+          "actual_kw": 3.352,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 3.35kW is below the EV threshold of 4.95kW (1.8 x typical 2.75kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "AC PLAUSIBILITY CREDITED: 2.79kW of a 3-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (2 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 2.795,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.151,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "23:00",
+          "reasoning": "Reading 2.346kW moderate. In EV window. Below sustained EV levels. Possible AC activity, but insufficient evidence. Post-processing AC plausibility check: credited 1.97kW at low confidence because a 3-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 1.969,
+            "units_running": 2
+          },
+          "actual_kw": 2.346,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 1.969,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0,
+          "flags": [
+            "AC PLAUSIBILITY CREDITED: 1.97kW of a 3-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (2 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ]
+        },
+        {
+          "time": "23:30",
+          "reasoning": "Reading 1.376kW moderate. Not in EV window. Fits ordinary load. No strong AC or induction evidence. Post-processing AC plausibility check: credited 1.00kW at low confidence because a 3-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 0.999,
+            "units_running": 1
+          },
+          "actual_kw": 1.376,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.999,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0,
+          "flags": [
+            "AC PLAUSIBILITY CREDITED: 1.00kW of a 3-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (1 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ]
+        }
+      ],
+      "day_warnings": [],
+      "day_energy_kwh": {
+        "induction": 0.0,
+        "ev": 0.0,
+        "ac": 36.413,
+        "lighting:Tube light": 0.426,
+        "lighting:Bulb": 0.209,
+        "fan": 2.184,
+        "other:Television": 0.867,
+        "fridge": 2.724,
+        "other:Mixer": 0.43,
+        "other:Washing machine": 1.317,
+        "unexplained": 3.712,
+        "meter_total": 48.282
+      },
+      "retrieved_chunks": []
+    },
+    "2026-07-03": {
+      "slots": [
+        {
+          "time": "00:00",
+          "reasoning": "Actual 3.138kW close to typical 3.483kW, within recent range. No surge above typical. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.138,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 2.815,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.66kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.66kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 3.14kW is below the EV threshold of 6.27kW (1.8 x typical 3.48kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "CALIBRATION: ordinary-equipment scale x1.80 from this day's 43 quiet slots"
+          ]
+        },
+        {
+          "time": "00:30",
+          "reasoning": "Actual 3.45kW matches typical 3.444kW, within recent range. No significant deviation. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.45,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 3.127,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.97kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.97kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 3.45kW is below the EV threshold of 6.20kW (1.8 x typical 3.44kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "01:00",
+          "reasoning": "Actual 3.356kW matches typical 3.433kW, within recent range. No significant deviation. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.356,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 3.033,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.88kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.88kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 3.36kW is below the EV threshold of 6.18kW (1.8 x typical 3.43kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "01:30",
+          "reasoning": "Actual 3.426kW close to typical 3.367kW, within recent range. No significant deviation. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.426,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 3.103,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.95kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.95kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 3.43kW is below the EV threshold of 6.06kW (1.8 x typical 3.37kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "02:00",
+          "reasoning": "Actual 3.026kW close to typical 3.339kW, within recent range. No significant deviation. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.026,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 2.703,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.55kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.55kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 3.03kW is below the EV threshold of 6.01kW (1.8 x typical 3.34kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "02:30",
+          "reasoning": "Actual 2.772kW below typical 3.323kW, within recent range. No surge above typical. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.772,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 2.449,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.29kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.29kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 2.77kW is below the EV threshold of 5.98kW (1.8 x typical 3.32kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "03:00",
+          "reasoning": "Actual 2.188kW below typical 3.223kW, within recent range. No surge above typical. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.188,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 1.865,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 1.71kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (1.71kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 2.19kW is below the EV threshold of 5.80kW (1.8 x typical 3.22kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "03:30",
+          "reasoning": "Actual 2.184kW below typical 3.206kW, within recent range. No surge above typical. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.184,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 1.861,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 1.70kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (1.70kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 2.18kW is below the EV threshold of 5.77kW (1.8 x typical 3.21kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "04:00",
+          "reasoning": "Actual 3.0kW close to typical 3.137kW, within recent range. No significant deviation. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.0,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 2.677,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.52kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.52kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 3.00kW is below the EV threshold of 5.65kW (1.8 x typical 3.14kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "04:30",
+          "reasoning": "Actual 3.188kW close to typical 3.131kW, within recent range. No significant deviation. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 3.188,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.009,
+            "lighting:Bulb": 0.005,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 2.865,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.71kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.71kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 3.19kW is below the EV threshold of 5.64kW (1.8 x typical 3.13kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "05:00",
+          "reasoning": "Actual 2.746kW below typical 3.162kW, within recent range. No surge above typical. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.746,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 2.369,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.27kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.27kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 2.75kW is below the EV threshold of 5.69kW (1.8 x typical 3.16kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "05:30",
+          "reasoning": "Actual 2.234kW below typical 3.013kW, within recent range. No surge above typical. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.234,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 1.857,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 1.75kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (1.75kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 2.23kW is below the EV threshold of 5.42kW (1.8 x typical 3.01kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "06:00",
+          "reasoning": "Actual 2.134kW below typical 3.017kW, within recent range. No surge above typical. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.134,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.113,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.472
+          },
+          "unexplained_kw": 1.242,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 1.65kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (1.65kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 2.13kW is below the EV threshold of 5.43kW (1.8 x typical 3.02kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "06:30",
+          "reasoning": "Actual 1.886kW below typical 2.711kW, within recent range. No surge above typical. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.886,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.113,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.472
+          },
+          "unexplained_kw": 0.994,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 1.41kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (1.41kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.89kW is below the EV threshold of 4.88kW (1.8 x typical 2.71kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "07:00",
+          "reasoning": "Actual 1.968kW below typical 2.363kW, within recent range. No surge above typical. Reading below max_ac_plus_other_kw(7.7kW). Could be AC + ordinary equipment.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.968,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.472
+          },
+          "unexplained_kw": 1.137,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 1.49kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (1.49kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.97kW is below the EV threshold of 4.25kW (1.8 x typical 2.36kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "07:30",
+          "reasoning": "Actual 2.744kW above typical 1.643kW. Surge suggests possible EV activity. But not sustained plateau yet. Needs more slots to confirm EV pattern.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.744,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.472
+          },
+          "unexplained_kw": 1.913,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 2.26kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (2.26kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 2.74kW is below the EV threshold of 2.96kW (1.8 x typical 1.64kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "AC NOT CONSIDERED: excess 1.10kW over typical is left as nothing active, but AC could plausibly explain it (ac_unit_kw=1.85kW, ac_total_kw=5.55kW) - check whether it was actually weighed or just skipped"
+          ]
+        },
+        {
+          "time": "08:00",
+          "reasoning": "Actual 2.178kW significantly above typical 1.499kW. Sustained high reading compared to neighbors. Fits EV profile with gradual decline from previous peak.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.178,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 2.18kW is below the EV threshold of 2.70kW (1.8 x typical 1.50kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "EV CREDITED: inside an EV window there is 1.70kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (1.70kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 2.18kW is below the EV threshold of 2.70kW (1.8 x typical 1.50kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.472
+          },
+          "unexplained_kw": 1.347
+        },
+        {
+          "time": "08:30",
+          "reasoning": "Actual 1.454kW near typical 0.912kW. Possible slight elevation. Not enough for AC or induction. Likely continuation of EV decline.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.454,
+          "flags": [
+            "EV LAST-RESORT GATE: actual 1.45kW is below the EV threshold of 1.64kW (1.8 x typical 0.91kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained",
+            "EV CREDITED: inside an EV window there is 0.97kW of headroom beyond the day's floor, ac and induction, in a 18-slot run; credited to ev (0.97kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.45kW is below the EV threshold of 1.64kW (1.8 x typical 0.91kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ],
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.472
+          },
+          "unexplained_kw": 0.623
+        },
+        {
+          "time": "09:00",
+          "reasoning": "Actual 0.636kW near typical 1.136kW. Low reading near floor. No signs of any major appliance running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.636,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.003,
+            "lighting:Bulb": 0.002,
+            "fan": 0.083,
+            "other:Television": 0.026,
+            "fridge": 0.116,
+            "other:Mixer": 0.059,
+            "other:Washing machine": 0.347
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "09:30",
+          "reasoning": "Actual 0.482kW very low, near ordinary_floor_kw 0.18kW. Only ordinary equipment running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.482,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.003,
+            "lighting:Bulb": 0.001,
+            "fan": 0.07,
+            "other:Television": 0.022,
+            "fridge": 0.097,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.29
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "10:00",
+          "reasoning": "Actual 0.604kW near ordinary_floor_kw 0.18kW. Only ordinary equipment running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.604,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.036,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.29
+        },
+        {
+          "time": "10:30",
+          "reasoning": "Actual 2.062kW significantly above typical 1.653kW. Sudden rise suggests possible EV start. Needs confirmation with more slots.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.2,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.062,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.036,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 1.748
+        },
+        {
+          "time": "11:00",
+          "reasoning": "Actual 2.578kW significantly above typical 1.399kW. Sustained high reading confirms EV charging started at 10:30.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": true,
+            "confidence": 0.66,
+            "attributed_kw": 2.398,
+            "trend": "within_day"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.578,
+          "balance": {
+            "induction": 0.0,
+            "ev": 2.398,
+            "ac": 0.0,
+            "lighting:Tube light": 0.002,
+            "lighting:Bulb": 0.001,
+            "fan": 0.056,
+            "other:Television": 0.018,
+            "fridge": 0.077,
+            "other:Mixer": 0.026,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0,
+          "flags": [
+            "TIMING LEAN: ev run starts 11:00, before the usual evening/night start - confidence lowered, label kept",
+            "DURATION FLAG: ev ran 1 slot(s), below the 4-slot minimum for a real charging session"
+          ]
+        },
+        {
+          "time": "11:30",
+          "reasoning": "Actual 0.528kW drops sharply from 2.578kW at 11:00. Not consistent with EV. Very low, near ordinary_floor_kw. Indicates EV stopped.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.528,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.036,
+            "fridge": 0.158,
+            "other:Mixer": 0.054,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.16
+        },
+        {
+          "time": "12:00",
+          "reasoning": "Actual 0.18kW equals ordinary_floor_kw. Nothing beyond basic equipment running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.18,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.002,
+            "lighting:Bulb": 0.001,
+            "fan": 0.057,
+            "other:Television": 0.014,
+            "fridge": 0.079,
+            "other:Mixer": 0.027,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "12:30",
+          "reasoning": "Actual 0.28kW slightly above ordinary_floor_kw. Still minimal usage.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.28,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.089,
+            "other:Television": 0.021,
+            "fridge": 0.123,
+            "other:Mixer": 0.042,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "13:00",
+          "reasoning": "Actual 0.38kW slightly above ordinary_floor_kw. Still minimal usage.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.38,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.003,
+            "lighting:Bulb": 0.002,
+            "fan": 0.086,
+            "other:Television": 0.021,
+            "fridge": 0.12,
+            "other:Mixer": 0.041,
+            "other:Washing machine": 0.108
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "13:30",
+          "reasoning": "Actual 0.812kW near typical 0.833kW. No significant deviation. Regular daytime usage.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.812,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.142
+          },
+          "unexplained_kw": 0.365
+        },
+        {
+          "time": "14:00",
+          "reasoning": "Actual 1.58kW above typical 1.529kW. Minor fluctuation. No clear indication of specific appliance.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.58,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.142
+          },
+          "unexplained_kw": 1.133
+        },
+        {
+          "time": "14:30",
+          "reasoning": "Actual 0.236kW very low. Near ordinary_floor_kw. Minimal equipment running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.236,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.002,
+            "lighting:Bulb": 0.001,
+            "fan": 0.06,
+            "other:Television": 0.014,
+            "fridge": 0.083,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.075
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "15:00",
+          "reasoning": "Actual 0.296kW very low. Near ordinary_floor_kw. Minimal equipment running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.296,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.003,
+            "lighting:Bulb": 0.001,
+            "fan": 0.075,
+            "other:Television": 0.018,
+            "fridge": 0.104,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.094
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "15:30",
+          "reasoning": "Actual 0.286kW very low. Near ordinary_floor_kw. Minimal equipment running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.286,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.003,
+            "lighting:Bulb": 0.001,
+            "fan": 0.073,
+            "other:Television": 0.017,
+            "fridge": 0.101,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.091
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "16:00",
+          "reasoning": "Actual 0.298kW very low. Near ordinary_floor_kw. Minimal equipment running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.298,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.004,
+            "lighting:Bulb": 0.002,
+            "fan": 0.111,
+            "other:Television": 0.026,
+            "fridge": 0.154,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.001
+        },
+        {
+          "time": "16:30",
+          "reasoning": "Actual 1.922kW significantly above typical 1.761kW. Possible start of evening activities. No clear appliance signature yet. Post-processing AC plausibility check: credited 1.62kW at low confidence because a 2-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 1.617,
+            "units_running": 1
+          },
+          "actual_kw": 1.922,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 1.617,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.027,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0,
+          "flags": [
+            "AC PLAUSIBILITY CREDITED: 1.62kW of a 2-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (1 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ]
+        },
+        {
+          "time": "17:00",
+          "reasoning": "Actual 1.866kW above typical 1.251kW. No clear appliance signature. Evening usage increase. Post-processing AC plausibility check: credited 1.33kW at low confidence because a 2-slot unexplained-load run fits surveyed AC.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.35,
+            "attributed_kw": 1.327,
+            "units_running": 1
+          },
+          "actual_kw": 1.866,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 1.327,
+            "lighting:Tube light": 0.005,
+            "lighting:Bulb": 0.002,
+            "fan": 0.113,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0,
+          "flags": [
+            "AC PLAUSIBILITY CREDITED: 1.33kW of a 2-slot sustained unexplained-load run was assigned to surveyed AC at low confidence (1 unit(s)); adjacent slots support a run; this is an estimate, not confirmed AC use"
+          ]
+        },
+        {
+          "time": "17:30",
+          "reasoning": "Actual 0.774kW near typical 0.923kW. No significant deviation. Normal evening usage.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.774,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.063,
+            "lighting:Bulb": 0.032,
+            "fan": 0.113,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.081,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.147
+        },
+        {
+          "time": "18:00",
+          "reasoning": "Actual 0.534kW near typical 0.529kW. No significant deviation. Basic evening usage.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.534,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.054,
+            "lighting:Bulb": 0.027,
+            "fan": 0.097,
+            "other:Television": 0.153,
+            "fridge": 0.134,
+            "other:Mixer": 0.069,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "18:30",
+          "reasoning": "Actual 0.352kW near ordinary_floor_kw. Minimal equipment running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.352,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.035,
+            "lighting:Bulb": 0.018,
+            "fan": 0.064,
+            "other:Television": 0.101,
+            "fridge": 0.089,
+            "other:Mixer": 0.046,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "19:00",
+          "reasoning": "Actual 0.288kW near ordinary_floor_kw. Minimal equipment running.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.288,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.039,
+            "lighting:Bulb": 0.019,
+            "fan": 0.049,
+            "other:Television": 0.078,
+            "fridge": 0.068,
+            "other:Mixer": 0.035,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "19:30",
+          "reasoning": "Actual 1.132kW above typical 0.749kW. Rise indicates possible start of cooking or AC. Fits potential AC startup.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 0.952,
+            "units_running": 1
+          },
+          "actual_kw": 1.132,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.952,
+            "lighting:Tube light": 0.024,
+            "lighting:Bulb": 0.012,
+            "fan": 0.031,
+            "other:Television": 0.049,
+            "fridge": 0.043,
+            "other:Mixer": 0.022,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "20:00",
+          "reasoning": "Actual 1.672kW above typical 1.186kW. Continuation of elevated usage. AC likely continuing. No signs of induction or EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": true,
+            "confidence": 0.8,
+            "attributed_kw": 1.492,
+            "units_running": 1
+          },
+          "actual_kw": 1.672,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 1.492,
+            "lighting:Tube light": 0.024,
+            "lighting:Bulb": 0.012,
+            "fan": 0.031,
+            "other:Television": 0.049,
+            "fridge": 0.043,
+            "other:Mixer": 0.022,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.0
+        },
+        {
+          "time": "20:30",
+          "reasoning": "Actual 0.76kW drops from 1.672kW. AC likely cycled off. No signs of induction or EV.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 0.76,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.09,
+            "lighting:Bulb": 0.045,
+            "fan": 0.113,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.174
+        },
+        {
+          "time": "21:00",
+          "reasoning": "Actual 1.334kW above typical 1.958kW. Lower than typical. No signs of major appliances.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.334,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.09,
+            "lighting:Bulb": 0.045,
+            "fan": 0.113,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.748,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 0.85kW of headroom beyond the day's floor, ac and induction, in a 5-slot run; credited to ev (0.85kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.33kW is below the EV threshold of 3.52kW (1.8 x typical 1.96kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "21:30",
+          "reasoning": "Actual 1.378kW below typical 2.005kW. No signs of major appliances.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.378,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.09,
+            "lighting:Bulb": 0.045,
+            "fan": 0.113,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.792,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 0.90kW of headroom beyond the day's floor, ac and induction, in a 5-slot run; credited to ev (0.90kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.38kW is below the EV threshold of 3.61kW (1.8 x typical 2.00kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "22:00",
+          "reasoning": "Actual 1.438kW below typical 2.039kW. No signs of major appliances.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.438,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.09,
+            "lighting:Bulb": 0.045,
+            "fan": 0.151,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.814,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 0.96kW of headroom beyond the day's floor, ac and induction, in a 5-slot run; credited to ev (0.96kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.44kW is below the EV threshold of 3.67kW (1.8 x typical 2.04kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "22:30",
+          "reasoning": "Actual 1.306kW significantly below typical 2.75kW. No signs of major appliances.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.306,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.151,
+            "other:Television": 0.18,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.749,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 0.83kW of headroom beyond the day's floor, ac and induction, in a 5-slot run; credited to ev (0.83kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.31kW is below the EV threshold of 4.95kW (1.8 x typical 2.75kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "23:00",
+          "reasoning": "Actual 1.162kW significantly below typical 3.103kW. No signs of major appliances.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0.0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 1.162,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 0.785,
+          "flags": [
+            "EV CREDITED: inside an EV window there is 0.68kW of headroom beyond the day's floor, ac and induction, in a 5-slot run; credited to ev (0.68kW, low confidence)",
+            "EV LAST-RESORT GATE: actual 1.16kW is below the EV threshold of 5.59kW (1.8 x typical 3.10kW); EV removed, use surveyed equipment/supported induction or AC, otherwise leave the load unexplained"
+          ]
+        },
+        {
+          "time": "23:30",
+          "reasoning": "Actual 2.166kW below typical 3.452kW. No signs of major appliances.",
+          "induction": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ev": {
+            "active": false,
+            "confidence": 0.0,
+            "attributed_kw": 0,
+            "trend": "insufficient_history"
+          },
+          "ac": {
+            "active": false,
+            "confidence": 0.3,
+            "attributed_kw": 0,
+            "units_running": 0
+          },
+          "actual_kw": 2.166,
+          "balance": {
+            "induction": 0.0,
+            "ev": 0.0,
+            "ac": 0.0,
+            "lighting:Tube light": 0.045,
+            "lighting:Bulb": 0.023,
+            "fan": 0.151,
+            "other:Television": 0.0,
+            "fridge": 0.158,
+            "other:Mixer": 0.0,
+            "other:Washing machine": 0.0
+          },
+          "unexplained_kw": 1.789
+        }
+      ],
+      "day_warnings": [],
+      "day_energy_kwh": {
+        "induction": 0.0,
+        "ev": 1.199,
+        "ac": 2.694,
+        "lighting:Tube light": 0.544,
+        "lighting:Bulb": 0.274,
+        "fan": 2.684,
+        "other:Television": 1.038,
+        "fridge": 3.323,
+        "other:Mixer": 0.545,
+        "other:Washing machine": 2.06,
+        "unexplained": 23.838,
+        "meter_total": 38.197
+      },
+      "retrieved_chunks": []
+    }
+  }
+}

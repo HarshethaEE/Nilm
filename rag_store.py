@@ -19,12 +19,16 @@ understanding, just hashed term overlap) and a warning prints once so
 nobody mistakes it for the real thing. On a normal machine with internet
 access, sentence-transformers loads fine and the fallback never triggers.
 """
-import os, json, warnings
+import os, json, re, warnings
 import numpy as np
 import faiss
 from config import OUT_PATH
+from judge_config import LLM_PROVIDER, MODEL_ID, PROMPT_VERSION
 
-INDEX_DIR = os.path.join(OUT_PATH, "rag_index")
+RAG_NAMESPACE = re.sub(
+    r"[^A-Za-z0-9._-]+", "_", f"{LLM_PROVIDER}-{MODEL_ID}-{PROMPT_VERSION}"
+)
+INDEX_DIR = os.path.join(OUT_PATH, "rag_index", RAG_NAMESPACE)
 INDEX_PATH = os.path.join(INDEX_DIR, "faiss.index")
 META_PATH = os.path.join(INDEX_DIR, "meta.json")
 EMBED_DIM = 384  # matches all-MiniLM-L6-v2's output size

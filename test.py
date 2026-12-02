@@ -1,30 +1,18 @@
-import os
-from openai import OpenAI
+from bedrock_client import converse_json
 
-client = OpenAI(
-    base_url="https://router.huggingface.co/v1",
-    api_key=os.environ["HF_TOKEN"],
+
+SMOKE_SCHEMA = {
+    "type": "object",
+    "properties": {"message": {"type": "string"}},
+    "required": ["message"],
+    "additionalProperties": False,
+}
+
+result = converse_json(
+    "Return a short confirmation in the required JSON format.",
+    "Confirm that a direct Boto3 call to Amazon Bedrock succeeded.",
+    SMOKE_SCHEMA,
+    "bedrock_smoke_test",
+    max_tokens=100,
 )
-
-completion = client.chat.completions.create(
-    model="Qwen/Qwen3.5-4B:featherless-ai",
-    messages=[
-        {
-            "role": "user",
-            "content": [
-                {
-                    "type": "text",
-                    "text": "Describe this image in one sentence."
-                },
-                {
-                    "type": "image_url",
-                    "image_url": {
-                        "url": "https://cdn.britannica.com/61/93061-050-99147DCE/Statue-of-Liberty-Island-New-York-Bay.jpg"
-                    }
-                }
-            ]
-        }
-    ],
-)
-
-print(completion.choices[0].message)
+print(result["message"])

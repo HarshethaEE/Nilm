@@ -1,5 +1,6 @@
 venv/
 .env
+.env.litellm
 __pycache__/
 *.pyc
 out/
